@@ -1,0 +1,2005 @@
+<!DOCTYPE html>
+<html lang="vi" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Từ vựng ôn thi CK1 - Global Success 8 (544 từ)</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              300: '#a5b4fc',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              800: '#3730a3',
+              900: '#312e81',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Hiệu ứng lật thẻ 3D mượt mà */
+    .perspective-1000 {
+      perspective: 1200px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    /* Thanh cuộn tinh tế */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.4);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.65);
+    }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+    .animate-shake {
+      animation: shake 0.32s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col">
+
+  <!-- HEADER & THANH TIẾN ĐỘ TỔNG THỂ -->
+  <header class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <!-- Logo & Tiêu đề -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-indigo-600 flex items-center justify-center text-white font-bold shadow-md shadow-brand-500/20">
+            GS8
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+              Từ Vựng Ôn Thi CK1 – Global Success 8
+            </h1>
+            <p class="text-xs text-slate-500 dark:text-slate-400">
+              Trọn bộ 544 mục từ vựng chuẩn tài liệu • Học & Luyện tập đa chế độ
+            </p>
+          </div>
+        </div>
+
+        <!-- Thanh tiến độ tổng thể + Các nút chức năng -->
+        <div class="flex items-center gap-3 sm:gap-4 flex-wrap">
+          <!-- Tiến độ tổng -->
+          <div class="bg-slate-100 dark:bg-slate-800/90 px-3.5 py-2 rounded-xl border border-slate-200/80 dark:border-slate-700/80 min-w-[200px] sm:min-w-[240px]">
+            <div class="flex justify-between items-center text-xs font-semibold mb-1">
+              <span class="text-slate-600 dark:text-slate-300">Tiến độ đã thuộc</span>
+              <span id="global-progress-text" class="text-brand-600 dark:text-brand-400">0 / 544 (0%)</span>
+            </div>
+            <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+              <div id="global-progress-bar" class="h-full bg-gradient-to-r from-brand-500 to-emerald-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <!-- Nút lọc nhanh danh sách từ làm sai -->
+          <button id="btn-quick-wrong" onclick="selectWrongFilter()" class="relative inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-rose-50 text-rose-700 hover:bg-rose-100 dark:bg-rose-950/60 dark:text-rose-300 dark:hover:bg-rose-900/60 border border-rose-200 dark:border-rose-800/70 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+            <span>Từ làm sai</span>
+            <span id="wrong-count-badge" class="px-2 py-0.5 text-xs font-bold rounded-full bg-rose-600 text-white">0</span>
+          </button>
+
+          <!-- Nút Dark Mode -->
+          <button id="btn-theme-toggle" onclick="toggleTheme()" title="Chuyển đổi giao diện Sáng / Tối" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">
+            <!-- Icon Mặt trời (hiện ở Dark mode) -->
+            <svg id="icon-sun" class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            <!-- Icon Mặt trăng (hiện ở Light mode) -->
+            <svg id="icon-moon" class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          </button>
+
+          <!-- Nút Reset tiến độ -->
+          <button onclick="openResetModal()" title="Đặt lại tiến độ học" class="p-2.5 rounded-xl bg-slate-100 hover:bg-rose-50 dark:bg-slate-800 dark:hover:bg-rose-950/50 text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400 border border-slate-200 dark:border-slate-700 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- THANH ĐIỀU KHIỂN CHẶNG & CHẾ ĐỘ HỌC -->
+  <div class="bg-white dark:bg-slate-900/60 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 space-y-4">
+      <!-- Hàng 1: Chọn chặng học & Tìm kiếm -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+        <!-- Bộ chọn chặng -->
+        <div class="md:col-span-5 flex items-center gap-2">
+          <label for="stage-select" class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 whitespace-nowrap">
+            Phạm vi ôn:
+          </label>
+          <select id="stage-select" onchange="handleStageChange(this.value)" class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500">
+            <option value="all">Tất cả 544 từ vựng (1 – 544)</option>
+            <option value="stage-1">Chặng 1: Từ 1 – 50 (50 từ)</option>
+            <option value="stage-2">Chặng 2: Từ 51 – 100 (50 từ)</option>
+            <option value="stage-3">Chặng 3: Từ 101 – 150 (50 từ)</option>
+            <option value="stage-4">Chặng 4: Từ 151 – 200 (50 từ)</option>
+            <option value="stage-5">Chặng 5: Từ 201 – 250 (50 từ)</option>
+            <option value="stage-6">Chặng 6: Từ 251 – 300 (50 từ)</option>
+            <option value="stage-7">Chặng 7: Từ 301 – 350 (50 từ)</option>
+            <option value="stage-8">Chặng 8: Từ 351 – 400 (50 từ)</option>
+            <option value="stage-9">Chặng 9: Từ 401 – 450 (50 từ)</option>
+            <option value="stage-10">Chặng 10: Từ 451 – 500 (50 từ)</option>
+            <option value="stage-11">Chặng 11: Từ 501 – 544 (44 từ)</option>
+            <option value="wrong">⚠️ Danh sách từ làm sai / Cần ôn lại</option>
+            <option value="unmastered">📌 Các từ chưa thuộc</option>
+          </select>
+        </div>
+
+        <!-- Thanh tìm kiếm nhanh -->
+        <div class="md:col-span-5 relative">
+          <input id="search-input" type="text" oninput="handleSearch(this.value)" placeholder="Tìm nhanh từ tiếng Anh, nghĩa tiếng Việt hoặc số STT..." class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pl-10 pr-9 py-2.5 text-sm text-slate-800 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <button id="btn-clear-search" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">✕</button>
+        </div>
+
+        <!-- Chọn giọng đọc -->
+        <div class="md:col-span-2 flex items-center justify-end gap-2">
+          <select id="voice-accent" title="Chọn giọng phát âm" class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-500">
+            <option value="en-GB">🇬🇧 Anh - Anh</option>
+            <option value="en-US">🇺🇸 Anh - Mỹ</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Hàng 2: 5 Tab Chế độ học -->
+      <nav class="flex flex-wrap gap-2 pt-1" role="tablist">
+        <button onclick="switchTab('list')" id="tab-list" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-brand-600 text-white shadow-sm">
+          <span>📚 Danh sách & Tra cứu</span>
+        </button>
+        <button onclick="switchTab('flashcard')" id="tab-flashcard" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+          <span>🗂️ Flashcard Lật thẻ</span>
+        </button>
+        <button onclick="switchTab('quiz')" id="tab-quiz" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+          <span>📝 Trắc nghiệm</span>
+        </button>
+        <button onclick="switchTab('typing')" id="tab-typing" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+          <span>⌨️ Điền từ / Gõ đáp án</span>
+        </button>
+        <button onclick="switchTab('matching')" id="tab-matching" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+          <span>🔗 Nối cặp từ vựng</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- NỘI DUNG CHÍNH -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+
+    <!-- ==================== TAB 1: DANH SÁCH & TRA CỨU ==================== -->
+    <section id="view-list" class="space-y-4">
+      <!-- Thống kê nhỏ của bộ lọc hiện tại -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex flex-wrap items-center gap-4 text-sm">
+          <span class="font-semibold text-slate-700 dark:text-slate-200">
+            Đang hiển thị: <strong id="list-count" class="text-brand-600 dark:text-brand-400">544</strong> mục từ
+          </span>
+          <span class="text-slate-300 dark:text-slate-700">|</span>
+          <span class="text-emerald-600 dark:text-emerald-400 font-medium">
+            Đã thuộc trong nhóm: <strong id="list-mastered-count">0</strong>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button onclick="markCurrentStageMastered(true)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/70 transition">
+            ✓ Đánh dấu tất cả đã thuộc
+          </button>
+          <button onclick="markCurrentStageMastered(false)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition">
+            Bỏ đánh dấu nhóm này
+          </button>
+        </div>
+      </div>
+
+      <!-- Bảng danh sách từ vựng -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-100/80 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <th class="py-3.5 px-4 w-16 text-center">STT</th>
+                <th class="py-3.5 px-4 min-w-[180px]">Từ vựng</th>
+                <th class="py-3.5 px-4 min-w-[160px]">Phiên âm (IPA)</th>
+                <th class="py-3.5 px-4 min-w-[260px]">Nghĩa tiếng Việt</th>
+                <th class="py-3.5 px-4 w-44 text-center">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="vocab-table-body" class="divide-y divide-slate-100 dark:divide-slate-800/80 text-sm">
+              <!-- Dữ liệu render bằng JS -->
+            </tbody>
+          </table>
+        </div>
+        <div id="empty-list-state" class="hidden py-16 text-center">
+          <p class="text-slate-500 dark:text-slate-400 text-base font-medium">Không tìm thấy từ vựng nào phù hợp với bộ lọc hiện tại.</p>
+          <button onclick="resetFilters()" class="mt-3 px-4 py-2 rounded-xl bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700 transition">
+            Hiển thị lại toàn bộ 544 từ
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: FLASHCARD LẬT THẺ ==================== -->
+    <section id="view-flashcard" class="hidden max-w-3xl mx-auto space-y-5">
+      <!-- Thanh công cụ Flashcard -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex items-center gap-3">
+          <span id="fc-counter" class="px-3 py-1 rounded-lg bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 font-bold text-sm">
+            Thẻ 1 / 544
+          </span>
+          <span id="fc-status-badge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+            Chưa thuộc
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="toggleFlashcardDirection()" id="btn-fc-dir" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">
+            🔄 Mặt trước: Tiếng Anh
+          </button>
+          <button onclick="shuffleFlashcards()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">
+            🔀 Xáo trộn thẻ
+          </button>
+        </div>
+      </div>
+
+      <!-- Khung thẻ 3D -->
+      <div id="fc-container" class="perspective-1000 w-full h-[340px] sm:h-[380px] cursor-pointer select-none" onclick="flipCard()">
+        <div id="fc-inner" class="relative w-full h-full transform-style-3d">
+          <!-- Mặt trước -->
+          <div class="absolute inset-0 backface-hidden bg-white dark:bg-slate-900 rounded-3xl border-2 border-slate-200 dark:border-slate-800 shadow-lg p-6 sm:p-10 flex flex-col justify-between items-center text-center">
+            <div class="w-full flex justify-between items-center text-xs text-slate-400">
+              <span id="fc-front-stt" class="font-mono font-semibold">#1</span>
+              <span>Nhấn thẻ hoặc phím Space để lật</span>
+              <button onclick="event.stopPropagation(); speakCurrentFlashcard()" class="p-2 rounded-full bg-brand-50 hover:bg-brand-100 dark:bg-brand-950 dark:hover:bg-brand-900 text-brand-600 dark:text-brand-400 transition" title="Nghe phát âm">
+                🔊
+              </button>
+            </div>
+
+            <div class="my-auto space-y-3">
+              <div id="fc-front-main" class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                festivity
+              </div>
+              <div id="fc-front-sub" class="text-base sm:text-lg font-mono text-brand-600 dark:text-brand-400">
+                /festivǝti/
+              </div>
+            </div>
+
+            <div class="text-xs font-medium text-slate-400">
+              Mặt trước • Chạm để xem đáp án
+            </div>
+          </div>
+
+          <!-- Mặt sau -->
+          <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-brand-50 via-white to-indigo-50 dark:from-slate-900 dark:via-slate-900 dark:to-indigo-950/60 rounded-3xl border-2 border-brand-300 dark:border-brand-700/70 shadow-lg p-6 sm:p-10 flex flex-col justify-between items-center text-center">
+            <div class="w-full flex justify-between items-center text-xs text-brand-600 dark:text-brand-400">
+              <span id="fc-back-stt" class="font-mono font-semibold">#1</span>
+              <span>Đáp án & Nghĩa</span>
+              <button onclick="event.stopPropagation(); speakCurrentFlashcard()" class="p-2 rounded-full bg-brand-100 hover:bg-brand-200 dark:bg-brand-900 dark:hover:bg-brand-800 text-brand-700 dark:text-brand-300 transition" title="Nghe phát âm">
+                🔊
+              </button>
+            </div>
+
+            <div class="my-auto space-y-3">
+              <div id="fc-back-main" class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white leading-snug">
+                không khí lễ hội, sự vui vẻ; lễ hội
+              </div>
+              <div id="fc-back-sub" class="text-sm sm:text-base font-medium text-slate-600 dark:text-slate-300">
+                festivity • <span class="font-mono text-brand-600 dark:text-brand-400">/festivǝti/</span>
+              </div>
+            </div>
+
+            <div class="text-xs font-medium text-brand-600/80 dark:text-brand-400/80">
+              Đánh giá mức độ ghi nhớ của bạn bên dưới
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Các nút điều hướng & đánh giá Flashcard -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <button onclick="prevFlashcard()" class="py-3 px-4 rounded-2xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 font-semibold text-sm text-slate-700 dark:text-slate-200 transition shadow-sm">
+          ← Thẻ trước
+        </button>
+
+        <button onclick="markFlashcardStatus(false)" class="py-3 px-4 rounded-2xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/70 dark:hover:bg-rose-900/70 border border-rose-200 dark:border-rose-800/80 font-semibold text-sm text-rose-700 dark:text-rose-300 transition shadow-sm">
+          ✕ Chưa thuộc (Lưu sai)
+        </button>
+
+        <button onclick="markFlashcardStatus(true)" class="py-3 px-4 rounded-2xl bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/70 dark:hover:bg-emerald-900/70 border border-emerald-200 dark:border-emerald-800/80 font-semibold text-sm text-emerald-700 dark:text-emerald-300 transition shadow-sm">
+          ✓ Đã thuộc thẻ này
+        </button>
+
+        <button onclick="nextFlashcard()" class="py-3 px-4 rounded-2xl bg-brand-600 hover:bg-brand-700 font-semibold text-sm text-white transition shadow-sm">
+          Thẻ tiếp theo →
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: TRẮC NGHIỆM ==================== -->
+    <section id="view-quiz" class="hidden max-w-3xl mx-auto space-y-5">
+      <!-- Header Trắc nghiệm -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex items-center gap-4 text-sm font-semibold">
+          <span class="text-slate-600 dark:text-slate-300">Câu hỏi: <strong id="quiz-progress" class="text-brand-600 dark:text-brand-400">1 / 10</strong></span>
+          <span class="text-emerald-600 dark:text-emerald-400">Đúng: <strong id="quiz-score">0</strong></span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <select id="quiz-mode-select" onchange="initQuiz()" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">
+            <option value="en-vi">Anh → Chọn nghĩa Việt</option>
+            <option value="vi-en">Việt → Chọn từ Anh</option>
+            <option value="mixed">Trộn ngẫu nhiên</option>
+          </select>
+          <button onclick="initQuiz()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-50 hover:bg-brand-100 dark:bg-brand-950 dark:hover:bg-brand-900 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800 transition">
+            🔄 Tạo đề mới
+          </button>
+        </div>
+      </div>
+
+      <!-- Khung câu hỏi Trắc nghiệm -->
+      <div id="quiz-card" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-md p-6 sm:p-8 space-y-6">
+        <div class="space-y-2 text-center">
+          <span id="quiz-q-label" class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
+            Chọn nghĩa tiếng Việt đúng nhất
+          </span>
+          <div class="flex items-center justify-center gap-3 pt-2">
+            <h2 id="quiz-question-text" class="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">
+              festivity
+            </h2>
+            <button id="quiz-speak-btn" onclick="speakQuizWord()" class="p-2.5 rounded-full bg-brand-50 hover:bg-brand-100 dark:bg-brand-950 dark:hover:bg-brand-900 text-brand-600 dark:text-brand-400 transition" title="Nghe phát âm">
+              🔊
+            </button>
+          </div>
+          <p id="quiz-question-ipa" class="text-sm font-mono text-brand-600 dark:text-brand-400">
+            /festivǝti/
+          </p>
+        </div>
+
+        <!-- 4 Đáp án -->
+        <div id="quiz-options" class="grid grid-cols-1 gap-3">
+          <!-- Render bằng JS -->
+        </div>
+
+        <!-- Hộp giải thích đáp án -->
+        <div id="quiz-feedback" class="hidden rounded-2xl p-4 border text-sm space-y-1.5">
+          <!-- Render bằng JS -->
+        </div>
+
+        <div class="flex justify-end pt-2">
+          <button id="btn-quiz-next" onclick="nextQuizQuestion()" class="hidden px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition">
+            Câu tiếp theo →
+          </button>
+        </div>
+      </div>
+
+      <!-- Kết quả tổng kết bài Trắc nghiệm -->
+      <div id="quiz-summary" class="hidden bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-md p-8 text-center space-y-5">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-brand-100 dark:bg-brand-950 text-brand-600 dark:text-brand-400 flex items-center justify-center text-3xl">
+          🎯
+        </div>
+        <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Hoàn thành lượt luyện Trắc nghiệm!</h3>
+        <p id="quiz-summary-text" class="text-slate-600 dark:text-slate-300 text-base">
+          Bạn trả lời đúng 8 / 10 câu.
+        </p>
+        <div class="flex justify-center gap-3 pt-2">
+          <button onclick="initQuiz()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition">
+            Luyện lượt mới
+          </button>
+          <button onclick="selectWrongFilter()" class="px-5 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-950 dark:hover:bg-rose-900 text-rose-700 dark:text-rose-300 font-semibold text-sm border border-rose-200 dark:border-rose-800 transition">
+            Ôn lại các từ làm sai
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: ĐIỀN TỪ / GÕ ĐÁP ÁN ==================== -->
+    <section id="view-typing" class="hidden max-w-3xl mx-auto space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex items-center gap-4 text-sm font-semibold">
+          <span class="text-slate-600 dark:text-slate-300">Câu hỏi: <strong id="typing-progress" class="text-brand-600 dark:text-brand-400">1 / 10</strong></span>
+          <span class="text-emerald-600 dark:text-emerald-400">Đúng: <strong id="typing-score">0</strong></span>
+        </div>
+        <button onclick="initTyping()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-50 hover:bg-brand-100 dark:bg-brand-950 dark:hover:bg-brand-900 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800 transition">
+          🔄 Tạo lượt gõ từ mới
+        </button>
+      </div>
+
+      <div id="typing-card" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-md p-6 sm:p-8 space-y-6">
+        <div class="text-center space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-300">
+            Gõ từ tiếng Anh tương ứng với nghĩa dưới đây
+          </span>
+          <h2 id="typing-meaning" class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white leading-snug pt-1">
+            không khí lễ hội, sự vui vẻ; lễ hội
+          </h2>
+          <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+            <span id="typing-ipa-hint" class="font-mono bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-lg">IPA: /festivǝti/</span>
+            <span id="typing-length-hint" class="bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-lg">Gợi ý: 9 ký tự</span>
+            <button onclick="revealTypingHint()" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">
+              💡 Hiện chữ cái đầu
+            </button>
+          </div>
+          <p id="typing-letter-hint" class="hidden text-sm font-mono font-bold text-amber-600 dark:text-amber-400"></p>
+        </div>
+
+        <form onsubmit="submitTypingAnswer(event)" class="space-y-4 max-w-lg mx-auto">
+          <input id="typing-input" type="text" autocomplete="off" spellcheck="false" placeholder="Nhập từ tiếng Anh tại đây..." class="w-full text-center text-xl font-bold rounded-2xl border-2 border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3.5 text-slate-900 dark:text-white focus:outline-none focus:border-brand-500 transition" />
+
+          <div class="flex justify-center gap-3">
+            <button id="btn-typing-check" type="submit" class="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition">
+              Kiểm tra đáp án
+            </button>
+            <button id="btn-typing-next" type="button" onclick="nextTypingQuestion()" class="hidden px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-sm transition">
+              Câu tiếp theo →
+            </button>
+          </div>
+        </form>
+
+        <div id="typing-feedback" class="hidden rounded-2xl p-4 border text-sm max-w-lg mx-auto"></div>
+      </div>
+
+      <!-- Tổng kết Điền từ -->
+      <div id="typing-summary" class="hidden bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-md p-8 text-center space-y-5">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-3xl">
+          ⌨️
+        </div>
+        <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Hoàn thành lượt luyện Gõ từ!</h3>
+        <p id="typing-summary-text" class="text-slate-600 dark:text-slate-300 text-base"></p>
+        <div class="flex justify-center gap-3 pt-2">
+          <button onclick="initTyping()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition">
+            Luyện lượt mới
+          </button>
+          <button onclick="selectWrongFilter()" class="px-5 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-950 dark:hover:bg-rose-900 text-rose-700 dark:text-rose-300 font-semibold text-sm border border-rose-200 dark:border-rose-800 transition">
+            Ôn lại các từ làm sai
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: NỐI CẶP TỪ VỰNG ==================== -->
+    <section id="view-matching" class="hidden max-w-5xl mx-auto space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex flex-wrap items-center gap-4 text-sm font-semibold">
+          <span class="text-slate-600 dark:text-slate-300">Đã nối: <strong id="match-progress" class="text-emerald-600 dark:text-emerald-400">0 / 7</strong></span>
+          <span class="text-slate-600 dark:text-slate-300">Điểm: <strong id="match-score" class="text-brand-600 dark:text-brand-400">0</strong></span>
+          <span class="text-slate-600 dark:text-slate-300">Thời gian: <strong id="match-timer" class="font-mono">00:00</strong></span>
+        </div>
+
+        <button onclick="initMatchingGame()" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 hover:bg-brand-700 text-white transition shadow-sm">
+          🔄 Ván nối cặp mới
+        </button>
+      </div>
+
+      <div id="matching-board" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+        <!-- Cột Tiếng Anh -->
+        <div class="space-y-2.5">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 px-1">Cột A: Từ tiếng Anh</h3>
+          <div id="match-col-en" class="space-y-2.5"></div>
+        </div>
+
+        <!-- Cột Nghĩa Tiếng Việt -->
+        <div class="space-y-2.5">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 px-1">Cột B: Nghĩa tiếng Việt</h3>
+          <div id="match-col-vi" class="space-y-2.5"></div>
+        </div>
+      </div>
+
+      <!-- Thông báo thắng ván Nối cặp -->
+      <div id="match-win-banner" class="hidden bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 rounded-3xl p-6 text-center space-y-3">
+        <h3 class="text-xl font-bold text-emerald-800 dark:text-emerald-200">🎉 Tuyệt vời! Bạn đã nối chính xác toàn bộ các cặp từ!</h3>
+        <p id="match-win-stats" class="text-sm text-emerald-700 dark:text-emerald-300"></p>
+        <button onclick="initMatchingGame()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition">
+          Chơi ván tiếp theo →
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL XÁC NHẬN RESET TIẾN ĐỘ (Không dùng confirm/alert trình duyệt) -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-md w-full p-6 shadow-2xl space-y-4">
+      <h3 class="text-lg font-bold text-slate-900 dark:text-white">Đặt lại toàn bộ tiến độ học tập?</h3>
+      <p class="text-sm text-slate-600 dark:text-slate-300">
+        Hành động này sẽ xóa toàn bộ danh sách <strong>từ đã thuộc</strong> và <strong>từ làm sai</strong> đã lưu trên trình duyệt của bạn.
+      </p>
+      <div class="flex justify-end gap-3 pt-2">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200">
+          Hủy bỏ
+        </button>
+        <button onclick="confirmResetProgress()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-rose-600 hover:bg-rose-700 text-white">
+          Xác nhận xóa
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST THÔNG BÁO NHẸ -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-sm font-medium shadow-lg border border-slate-700 transition-opacity duration-300"></div>
+
+  <script>
+    // =========================================================================
+    // 1. DỮ LIỆU GỐC 544 MỤC TỪ VỰNG (ĐÃ LÀM SẠCH HOÀN TOÀN TAG "[Cần kiểm tra]")
+    // =========================================================================
+    const VOCAB_DATA = [
+      { id: 1, word: "festivity", meaning: "không khí lễ hội, sự vui vẻ; lễ hội", ipa: "/festivǝti/" },
+      { id: 2, word: "maintain", meaning: "duy trì; gìn giữ; duy trì, giữ gìn, bảo trì", ipa: "/mein'tein/ (hoặc /meim'tein/)" },
+      { id: 3, word: "maintenance", meaning: "sự duy trì, sự bảo trì; sự duy trì, bảo dưỡng", ipa: "/'meintənəns/" },
+      { id: 4, word: "maintainable", meaning: "có thể duy trì, bảo trì được", ipa: "/mein'teinəbl/" },
+      { id: 5, word: "respect", meaning: "tôn trọng; sự tôn trọng", ipa: "/ri'spekt/ (hoặc /rnspekt/)" },
+      { id: 6, word: "respectful", meaning: "tỏ vẻ tôn trọng, lễ phép", ipa: "/ri'spektfl/" },
+      { id: 7, word: "respectfully", meaning: "một cách tôn trọng, lễ phép", ipa: "/ri'spektfǝli/" },
+      { id: 8, word: "respectable", meaning: "đáng kính trọng (do địa vị, tính cách)", ipa: "/ri'spektəbl/" },
+      { id: 9, word: "respective", meaning: "tương ứng, riêng từng cái", ipa: "/ri'spektiv/" },
+      { id: 10, word: "respectively", meaning: "tương ứng, lần lượt", ipa: "/rr'spektivli/" },
+      { id: 11, word: "accept", meaning: "chấp nhận; chấp nhận, đồng ý nhận", ipa: "/ǝk'sept/" },
+      { id: 12, word: "acceptance", meaning: "sự chấp nhận, sự thừa nhận; sự chấp nhận", ipa: "/ǝk'septəns/" },
+      { id: 13, word: "acceptable", meaning: "có thể chấp nhận được", ipa: "/ǝk'septəbl/" },
+      { id: 14, word: "acceptably", meaning: "một cách chấp nhận được; một cách có thể chấp nhận được", ipa: "/ǝk'septəbli/" },
+      { id: 15, word: "unacceptable", meaning: "không thể chấp nhận được", ipa: "/ʌnǝk'septəbl/" },
+      { id: 16, word: "admire", meaning: "ngưỡng mộ, chiêm ngưỡng; khâm phục, ngưỡng mộ", ipa: "/ǝd'maiǝr/ (hoặc /ǝd'majə(r)/)" },
+      { id: 17, word: "admiration", meaning: "sự ngưỡng mộ, sự khâm phục", ipa: "/ædmə'reıʃn/" },
+      { id: 18, word: "admirable", meaning: "đáng ngưỡng mộ; đáng ngưỡng mộ, đáng khâm phục", ipa: "/'ædmərəbl/" },
+      { id: 19, word: "admirably", meaning: "một cách đáng ngưỡng mộ; một cách đáng khâm phục", ipa: "/'ædmərəbli/" },
+      { id: 20, word: "contest", meaning: "cuộc thi; tranh cãi, tranh đấu; tranh tài, thi đấu", ipa: "/'kontest/ (n), /kən'test/ (v)" },
+      { id: 21, word: "contestant", meaning: "thí sinh, người dự thi", ipa: "/kən'testənt/" },
+      { id: 22, word: "contestable", meaning: "có thể tranh cãi được", ipa: "/kən'testəbl/" },
+      { id: 23, word: "decorate", meaning: "trang trí", ipa: "/'dekǝreit/" },
+      { id: 24, word: "decoration", meaning: "sự trang trí, đồ trang trí", ipa: "/dekə'reıʃn/" },
+      { id: 25, word: "decorator", meaning: "người trang trí, thợ trang trí; người trang trí", ipa: "/'dekǝreitər/ (hoặc /'dekǝreitə(r)/)" },
+      { id: 26, word: "decorative", meaning: "tính trang trí; có tính trang trí, dùng để trang trí", ipa: "/'dekǝrǝtıv/" },
+      { id: 27, word: "decoratively", meaning: "cách trang trí", ipa: "/'dekǝrǝtıvli/" },
+      { id: 28, word: "oblige", meaning: "bắt buộc, ép buộc", ipa: "/ə'blaıdʒ/" },
+      { id: 29, word: "obligation", meaning: "mang một nghĩa vụ, bổn phận", ipa: "/ɒblɪ'geɪʃn/" },
+      { id: 30, word: "obligatory", meaning: "bắt buộc, cưỡng chế", ipa: "/ə'blıgətəri/" },
+      { id: 31, word: "obliged", meaning: "cảm thấy biết ơn (cảm thấy bị bắt buộc phải trả ơn)", ipa: "/ə'blaıdʒd/" },
+      { id: 32, word: "society", meaning: "xã hội", ipa: "/sə'saıəti/" },
+      { id: 33, word: "social", meaning: "thuộc về xã hội, có tính xã giao", ipa: "/'səʊʃl/" },
+      { id: 34, word: "socially", meaning: "về mặt xã hội, có tính xã giao", ipa: "/'səʊʃəli/" },
+      { id: 35, word: "socialize", meaning: "xã hội hóa, giao lưu, hòa nhập", ipa: "/'səʊʃəlaız/" },
+      { id: 36, word: "Artisan", meaning: "Nghệ nhân", ipa: "/ɑːtɪ'zæn/" },
+      { id: 37, word: "Avoid", meaning: "Tránh xa, tránh; Tránh", ipa: "/ǝ'void/" },
+      { id: 38, word: "bow", meaning: "cúi", ipa: "/baʊ/" },
+      { id: 39, word: "Cuisine", meaning: "Ẩm thực", ipa: "/kwi'zi:n/" },
+      { id: 40, word: "Dogsled", meaning: "Xe trượt tuyết chó kéo", ipa: "/'dɒgsled/" },
+      { id: 41, word: "Ethnology", meaning: "dân tộc học", ipa: "/eθ'nɒlədʒi/" },
+      { id: 42, word: "Experience", meaning: "Kinh nghiệm, trải nghiệm", ipa: "/ık'spıəriəns/" },
+      { id: 43, word: "Folk", meaning: "Dân gian; về dân gian, truyền thống", ipa: "/fǝʊk/" },
+      { id: 44, word: "Greet", meaning: "Chào hỏi, chào", ipa: "/gri:t/" },
+      { id: 45, word: "Greeting", meaning: "Lời chào", ipa: "/'gri:tɪŋ/" },
+      { id: 46, word: "Habit", meaning: "Thói quen", ipa: "/'hæbit/" },
+      { id: 47, word: "Hold", meaning: "Tổ chức; giữ, tổ chức", ipa: "/hǝʊld/" },
+      { id: 48, word: "Hug", meaning: "ôm", ipa: "/hʌg/" },
+      { id: 49, word: "Hurry", meaning: "Sự vội vàng, vội vàng", ipa: "/'hʌri/" },
+      { id: 50, word: "Igloo", meaning: "Lều tuyết", ipa: "/'iglu:/" },
+      { id: 51, word: "Impact", meaning: "Sự ảnh hưởng", ipa: "/'ɪmpækt/" },
+      { id: 52, word: "Independent", meaning: "Độc lập", ipa: "/ˌɪndɪ'pendənt/" },
+      { id: 53, word: "Interact", meaning: "Tương tác; tương tác", ipa: "/ˌɪntǝr'ækt/" },
+      { id: 54, word: "Interaction", meaning: "Sự tương tác", ipa: "/ˌɪntǝr'ækʃn/" },
+      { id: 55, word: "Lifestyle", meaning: "Lối sống", ipa: "/'laɪfstaɪl/" },
+      { id: 56, word: "Make craft", meaning: "Làm đồ thủ công", ipa: "/meik kra:ft/" },
+      { id: 57, word: "Mealtime", meaning: "", ipa: "/'mi:ltaım/" },
+      { id: 58, word: "Musher", meaning: "Người điều khiển xe trượt tuyết chó kéo", ipa: "/'mʌʃər/" },
+      { id: 59, word: "Native", meaning: "Bản địa", ipa: "/'neɪtɪv/" },
+      { id: 60, word: "Nomadic", meaning: "Du mục; du mục", ipa: "/nǝʊ'mædık/" },
+      { id: 61, word: "Offline", meaning: "Trực tiếp, ngoại tuyến", ipa: "/ˌɒf'laɪn/" },
+      { id: 62, word: "Online", meaning: "Trực tuyến", ipa: "/ˌɒn'laın/" },
+      { id: 63, word: "Online learning", meaning: "Việc học trực tuyến", ipa: "/ˌɒn'laɪn 'lɜːnɪŋ/" },
+      { id: 64, word: "Pottery", meaning: "Đồ gốm", ipa: "/'pɒtəri/" },
+      { id: 65, word: "resident", meaning: "người dân, dân cư", ipa: "/'rezɪdənt/" },
+      { id: 66, word: "Revive", meaning: "Hồi sinh, làm sống lại; làm sống lại, hồi sinh", ipa: "/ri'vaɪv/" },
+      { id: 67, word: "Roadside", meaning: "Lề đường", ipa: "/'rəʊdsaɪd/" },
+      { id: 68, word: "Serve", meaning: "Phục vụ", ipa: "/sɜːv/" },
+      { id: 69, word: "Staple", meaning: "Cơ bản, chủ yếu", ipa: "/'steɪpl/" },
+      { id: 70, word: "Street food", meaning: "Thức ăn đường phố", ipa: "/stri:t fu:d/" },
+      { id: 71, word: "Shake hands", meaning: "bắt tay", ipa: "/ʃeɪk hændz/" },
+      { id: 72, word: "Title", meaning: "Tước vị, danh hiệu", ipa: "/'taɪtl/" },
+      { id: 73, word: "Tribal", meaning: "Thuộc bộ lạc", ipa: "/'traıbəl/" },
+      { id: 74, word: "experienced", meaning: "từng trải, có kinh nghiệm", ipa: "/ık'spıəriənst/" },
+      { id: 75, word: "experiential", meaning: "theo kinh nghiệm", ipa: "/ıkˌspɪəri'enʃl/" },
+      { id: 76, word: "independent (n)", meaning: "người độc lập", ipa: "/ˌɪndɪ'pendənt/" },
+      { id: 77, word: "independence", meaning: "nền độc lập", ipa: "/ˌɪndɪ'pendəns/" },
+      { id: 78, word: "depend", meaning: "phụ thuộc", ipa: "/dɪ'pend/" },
+      { id: 79, word: "dependent (adj)", meaning: "phụ thuộc, lệ thuộc", ipa: "/dı'pendənt/" },
+      { id: 80, word: "dependent (n)", meaning: "người phụ thuộc", ipa: "/dı'pendənt/" },
+      { id: 81, word: "dependence", meaning: "sự phụ thuộc", ipa: "/dı'pendəns/" },
+      { id: 82, word: "interactive", meaning: "có tính tương tác", ipa: "/ˌıntǝr'æktıv/" },
+      { id: 83, word: "interactively", meaning: "tương tác", ipa: "/ˌɪntər'æktıvli/" },
+      { id: 84, word: "nomad", meaning: "người dân du mục", ipa: "/'nǝʊmæd/" },
+      { id: 85, word: "revival", meaning: "sự trở lại, hồi sinh", ipa: "/ri'vaɪvl/" },
+      { id: 86, word: "revivalism", meaning: "quá trình thức tỉnh", ipa: "/rı'vaıvəlızəm/" },
+      { id: 87, word: "revivalist", meaning: "người đánh thức lòng tin", ipa: "/ri'vaıvəlıst/" },
+      { id: 88, word: "look for", meaning: "kiếm, tìm", ipa: "" },
+      { id: 89, word: "knitting kit", meaning: "bộ dụng cụ đan", ipa: "/'nɪtɪŋ kɪt/" },
+      { id: 90, word: "be keen on", meaning: "thích, yêu thích làm gì", ipa: "/ki:n/" },
+      { id: 91, word: "DIY activity", meaning: "các hoạt động tự làm", ipa: "/ˌdiː aɪ ˈwaɪ ækˈtɪvəti/" },
+      { id: 92, word: "build dollhouses", meaning: "xây nhà búp bê", ipa: "/bild 'dɒlhaʊsɪz/" },
+      { id: 93, word: "make paper flowers", meaning: "làm hoa giấy", ipa: "/meik 'peipǝ(r) 'flaʊə(r)z/" },
+      { id: 94, word: "free time = leisure time", meaning: "thời gian rảnh", ipa: "/fri: taim/ /'leʒǝ(r) taim/" },
+      { id: 95, word: "hang out", meaning: "đi chơi", ipa: "/hæŋ/" },
+      { id: 96, word: "play sports", meaning: "chơi thể thao", ipa: "/pleɪ spɔːts/" },
+      { id: 97, word: "go to the cinema", meaning: "đi xem phim", ipa: "/'sınəmə/" },
+      { id: 98, word: "go cycling", meaning: "đạp xe", ipa: "/'saıklɪŋ/" },
+      { id: 99, word: "ride a horse", meaning: "cưỡi ngựa", ipa: "/raid hɔːs/" },
+      { id: 100, word: "comedy", meaning: "hài kịch", ipa: "/'kɒmədi/" },
+      { id: 101, word: "do DIY", meaning: "tự tay làm", ipa: "/ˌdiː aɪ 'waɪ/" },
+      { id: 102, word: "do puzzles", meaning: "giải chữ", ipa: "/'pʌzlz/" },
+      { id: 103, word: "surf the net", meaning: "lướt internet", ipa: "/sɜːf/" },
+      { id: 104, word: "message friends", meaning: "nhắn tin với bạn bè", ipa: "/'mesɪdʒ frendz/" },
+      { id: 105, word: "mental exercise", meaning: "bài luyện tập trí não", ipa: "/'mentl 'eksəsaiz/" },
+      { id: 106, word: "save money", meaning: "tiết kiệm tiền", ipa: "/seiv 'mʌni/" },
+      { id: 107, word: "creativity", meaning: "sự sáng tạo, óc sáng tạo", ipa: "/ˌkriːeɪ'tɪvəti/" },
+      { id: 108, word: "creative", meaning: "sáng tạo", ipa: "/kri'eɪtiv/" },
+      { id: 109, word: "create", meaning: "tạo ra, sáng tạo ra", ipa: "/kri'eɪt/" },
+      { id: 110, word: "creation", meaning: "sự tạo ra tác phẩm", ipa: "/kri'eɪʃn/" },
+      { id: 111, word: "creator", meaning: "người sáng tạo, người tạo ra", ipa: "/kri'eɪtǝ(r)/" },
+      { id: 112, word: "creatively", meaning: "một cách sáng tạo", ipa: "/kri'eɪtivli/" },
+      { id: 113, word: "improve", meaning: "cải thiện, nâng cao; Cải thiện", ipa: "/im'pru:v/" },
+      { id: 114, word: "improvement", meaning: "sự cải thiện, sự tiến bộ", ipa: "/im'pru:vmənt/" },
+      { id: 115, word: "physical health", meaning: "sức khỏe thể chất", ipa: "/'fɪzɪkl helθ/" },
+      { id: 116, word: "make friends", meaning: "kết bạn", ipa: "/frend/" },
+      { id: 117, word: "keep in touch", meaning: "giữ liên lạc", ipa: "/ki:p tʌtʃ/" },
+      { id: 118, word: "relaxed", meaning: "", ipa: "/ri'lækst/" },
+      { id: 119, word: "relax", meaning: "thư giãn, nghỉ ngơi", ipa: "/ri'læks/" },
+      { id: 120, word: "relaxation", meaning: "sự thư giãn, sự nghỉ ngơi", ipa: "/ˌriːlæk'seɪʃn/" },
+      { id: 121, word: "relaxing", meaning: "làm cho thư giãn, dễ chịu", ipa: "/ri'læksɪŋ/" },
+      { id: 122, word: "relaxant", meaning: "chất làm thư giãn / thuốc giãn cơ", ipa: "/ri'læksənt/" },
+      { id: 123, word: "computer skills", meaning: "các kỹ năng máy tính", ipa: "/kəm'pju:tə(r) skılz/" },
+      { id: 124, word: "learn something about IT", meaning: "học một thứ gì đó về IT công nghệ", ipa: "/lɜːn ə'baʊt/" },
+      { id: 125, word: "be crazy about", meaning: "say mê với", ipa: "/'kreɪzi/" },
+      { id: 126, word: "be fond of", meaning: "thích thú với", ipa: "/fɒnd/" },
+      { id: 127, word: "be interested in", meaning: "hứng thú với", ipa: "/'ɪntrəstɪd/" },
+      { id: 128, word: "(not) into", meaning: "(không) thích thú", ipa: "/'ɪntu:/" },
+      { id: 129, word: "take photos", meaning: "chụp ảnh", ipa: "/'fǝʊtǝʊz/" },
+      { id: 130, word: "go to the museum", meaning: "đi bảo tàng", ipa: "/mju'zi:ǝm/" },
+      { id: 131, word: "see a new exhibit", meaning: "xem triển lãm", ipa: "/ig'zıbıt/" },
+      { id: 132, word: "go out", meaning: "ra ngoài", ipa: "/aʊt/" },
+      { id: 133, word: "chef", meaning: "đầu bếp", ipa: "/ʃef/" },
+      { id: 134, word: "pumpkin soup", meaning: "súp bí đỏ", ipa: "/'pʌmpkɪn su:p/" },
+      { id: 135, word: "watch the cartoon", meaning: "xem hoạt hình", ipa: "/wɒtʃ/" },
+      { id: 136, word: "enjoy = like = prefer = fancy", meaning: "thích", ipa: "/laik/, /pri'fɜ:(r)/" },
+      { id: 137, word: "enjoyment", meaning: "sự thích thú, niềm vui; sự hứng thú, thích", ipa: "/in'dʒɔɪmənt/" },
+      { id: 138, word: "enjoyable", meaning: "thú vị, vui thích; Thú vị; thú vị, gây hứng thú", ipa: "/in'dʒɔɪəbl/" },
+      { id: 139, word: "enjoyably", meaning: "một cách thú vị, vui vẻ; hứng thú, thú vị", ipa: "/in'dʒɔɪəbli/" },
+      { id: 140, word: "detest = hate", meaning: "", ipa: "/dɪ'test/ /heit/" },
+      { id: 141, word: "cruel", meaning: "độc ác", ipa: "/'kru:ǝl/" },
+      { id: 142, word: "harm animals", meaning: "làm hại động vật", ipa: "/hɑːm/" },
+      { id: 143, word: "hurt", meaning: "làm tổn thương, làm đau", ipa: "/hɜ:t/" },
+      { id: 144, word: "invitation", meaning: "lời mời, thiệp mời", ipa: "/ˌɪnvɪ'teɪʃn/" },
+      { id: 145, word: "invite", meaning: "mời", ipa: "/in'vaɪt/" },
+      { id: 146, word: "inviting", meaning: "hấp dẫn, lôi cuốn, tạo cảm giác muốn đến", ipa: "/in'vaıtɪŋ/" },
+      { id: 147, word: "judo club", meaning: "câu lạc bộ võ judo", ipa: "/'dʒuːdəʊ klʌb/" },
+      { id: 148, word: "home-made", meaning: "làm", ipa: "/ˌhǝʊm'meid/" },
+      { id: 149, word: "paper folding", meaning: "gấp giấy", ipa: "/'peipǝ(r) 'fəʊldɪŋ/" },
+      { id: 150, word: "famous", meaning: "nổi tiếng", ipa: "/'feɪməs/" },
+      { id: 151, word: "fame", meaning: "danh tiếng, sự nổi tiếng", ipa: "/feim/" },
+      { id: 152, word: "famously", meaning: "một cách nổi tiếng, rất nổi tiếng là", ipa: "/'feɪməsli/" },
+      { id: 153, word: "snowboard", meaning: "trượt tuyết", ipa: "/'snǝʊbɔ:d/" },
+      { id: 154, word: "balance", meaning: "sự cân bằng", ipa: "/'bæləns/" },
+      { id: 155, word: "muscle", meaning: "cơ bắp", ipa: "/'mʌsl/" },
+      { id: 156, word: "strength", meaning: "sức mạnh, điểm mạnh", ipa: "/streŋkθ/" },
+      { id: 157, word: "strengthen", meaning: "tăng cường, làm bền chặt hơn", ipa: "/'streŋkθn/" },
+      { id: 158, word: "strong", meaning: "mạnh mẽ, khỏe mạnh", ipa: "/strɒŋ/" },
+      { id: 159, word: "strongly", meaning: "một cách mạnh mẽ, rất", ipa: "/'strɒŋli/" },
+      { id: 160, word: "reduce stress", meaning: "giảm căng thẳng", ipa: "/ri'dju:s stres/" },
+      { id: 161, word: "be good for", meaning: "tốt cho", ipa: "" },
+      { id: 162, word: "bracelet", meaning: "vòng tay", ipa: "/'breislǝt/" },
+      { id: 163, word: "patient", meaning: "kiên nhẫn", ipa: "/'peɪʃnt/" },
+      { id: 164, word: "patience", meaning: "", ipa: "/'peɪʃns/" },
+      { id: 165, word: "patiently", meaning: "một cách kiên nhẫn", ipa: "/'peɪʃntli/" },
+      { id: 166, word: "do judo", meaning: "", ipa: "/'dʒuːdəʊ/" },
+      { id: 167, word: "make models", meaning: "", ipa: "/'mɒdlz/" },
+      { id: 168, word: "adore", meaning: "yêu thích, say mê", ipa: "" },
+      { id: 169, word: "adorable", meaning: "đáng yêu, đáng quý mến", ipa: "/ə'dɔːrəbl/" },
+      { id: 170, word: "adorably", meaning: "đáng mến, đáng yêu", ipa: "/ə'dɔːrəbli/" },
+      { id: 171, word: "adoration", meaning: "sự kính yêu, quý mến", ipa: "/ˌædə'reɪʃn/" },
+      { id: 172, word: "addicted", meaning: "nghiện", ipa: "" },
+      { id: 173, word: "addict", meaning: "người nghiện, người say mê cái gì đó", ipa: "/'ædıkt/" },
+      { id: 174, word: "addiction", meaning: "thói nghiện", ipa: "/ə'dıkʃn/" },
+      { id: 175, word: "addictive", meaning: "có thể gây nghiện", ipa: "/ə'dıktıv/" },
+      { id: 176, word: "crazy", meaning: "rất thích, quá đam mê", ipa: "" },
+      { id: 177, word: "craziness", meaning: "sự say mê, sự điên dại", ipa: "/'kreızinəs/" },
+      { id: 178, word: "crazily", meaning: "một cách say mê, điên cuồng", ipa: "/'kreızıli/" },
+      { id: 179, word: "communicate", meaning: "giao tiếp", ipa: "" },
+      { id: 180, word: "communication", meaning: "sự giao tiếp", ipa: "/kəˌmjuːnɪ'keɪʃn/" },
+      { id: 181, word: "communicative", meaning: "dễ lan truyền, cởi mở, dễ giao tiếp", ipa: "/kə'mju:nıkətɪv/" },
+      { id: 182, word: "communicant", meaning: "người truyền tin, người tin", ipa: "/kə'mju:nıkənt/" },
+      { id: 183, word: "prefer", meaning: "thích hơn", ipa: "" },
+      { id: 184, word: "preferable", meaning: "thích hơn, được ưa chuộng hơn", ipa: "/'prefrǝbl/" },
+      { id: 185, word: "preferably", meaning: "tốt nhất là", ipa: "/'prefrǝbli/" },
+      { id: 186, word: "preference", meaning: "sở thích, ưa thích hơn", ipa: "/'prefrəns/" },
+      { id: 187, word: "satisfied", meaning: "hài lòng", ipa: "" },
+      { id: 188, word: "satisfy", meaning: "làm hài lòng, làm thỏa mãn", ipa: "/'sætisfai/" },
+      { id: 189, word: "satisfactory", meaning: "vừa ý, thoả đáng", ipa: "/ˌsætıs'fæktəri/" },
+      { id: 190, word: "satisfaction", meaning: "sự thoả mãn, sự toại nguyện", ipa: "/ˌsætis'fækʃn/" },
+      { id: 191, word: "snowboarding", meaning: "trượt tuyết bằng ván", ipa: "" },
+      { id: 192, word: "snowboard (n)", meaning: "cái ván trượt", ipa: "/'snǝʊbɔ:rd/" },
+      { id: 193, word: "snowboarder", meaning: "người trượt ván", ipa: "/'snəʊbɔːrdər/" },
+      { id: 194, word: "socialise", meaning: "giao tiếp để tạo mối quan hệ; xã hội hoá", ipa: "" },
+      { id: 195, word: "socialization", meaning: "", ipa: "/ˌsəʊʃələ'zeɪʃn/" },
+      { id: 196, word: "socialite", meaning: "người có vai vế trong xã hội, người giao thiệp rộng", ipa: "/'səʊʃəlaıt/" },
+      { id: 197, word: "socialist", meaning: "người theo chủ nghĩa xã hội", ipa: "/'səʊʃəlist/" },
+      { id: 198, word: "catch", meaning: "đánh được, câu được (cá)", ipa: "/kætʃ/" },
+      { id: 199, word: "cattle", meaning: "gia súc", ipa: "/'kætl/" },
+      { id: 200, word: "combine harvester", meaning: "máy gặt đập liên hợp", ipa: "/'kɒmbain 'hɑːvɪstə(r)/" },
+      { id: 201, word: "crop", meaning: "vụ, mùa; vụ mùa, trồng trọt", ipa: "/krɒp/" },
+      { id: 202, word: "cultivate", meaning: "trồng trọt; nuôi dưỡng; phát triển", ipa: "/'kʌltiveit/" },
+      { id: 203, word: "cultivated", meaning: "có học thức; được trồng trọt", ipa: "/'kʌltıveitid/" },
+      { id: 204, word: "cultivation", meaning: "sự trồng trọt; sự vun trồng", ipa: "/ˌkʌlti'veɪʃn/" },
+      { id: 205, word: "cultivator", meaning: "người trồng trọt; máy cày xới", ipa: "/'kʌltıveitǝ(r)/" },
+      { id: 206, word: "cultivable", meaning: "có thể canh tác được", ipa: "/'kʌltıvəbl/" },
+      { id: 207, word: "dry", meaning: "phơi khô, sấy khô", ipa: "/draɪ/" },
+      { id: 208, word: "feed", meaning: "cho ăn", ipa: "/fi:d/" },
+      { id: 209, word: "feed pigs", meaning: "chăn lợn", ipa: "/fi:d pigz/" },
+      { id: 210, word: "harvest", meaning: "vụ thu hoạch; gặt hái; vụ mùa", ipa: "/'hɑːvist/" },
+      { id: 211, word: "herd", meaning: "chăn giữ vật nuôi", ipa: "/hɜ:d/" },
+      { id: 212, word: "hospitable", meaning: "mến khách, hiếu khách", ipa: "/hɒ'spɪtəbl/" },
+      { id: 213, word: "hospitality", meaning: "tiếp đãi nồng hậu", ipa: "" },
+      { id: 214, word: "hospitably", meaning: "một cách hiếu khách", ipa: "/hɒ'spitəbli/" },
+      { id: 215, word: "lighthouse", meaning: "hải đăng", ipa: "" },
+      { id: 216, word: "load", meaning: "chất, chở", ipa: "/ləʊd/" },
+      { id: 217, word: "milk", meaning: "sữa; vắt (sữa)", ipa: "/milk/" },
+      { id: 218, word: "orchard", meaning: "vườn cây ăn quả", ipa: "/'ɔːtʃəd/" },
+      { id: 219, word: "paddy field", meaning: "ruộng lúa", ipa: "/'pædi fi:ld/" },
+      { id: 220, word: "plough", meaning: "cày (thửa ruộng)", ipa: "/plaʊ/" },
+      { id: 221, word: "picturesque", meaning: "đẹp như tranh vẽ", ipa: "/ˌpıktʃə'resk/" },
+      { id: 222, word: "picture", meaning: "bức tranh, bức ảnh", ipa: "" },
+      { id: 223, word: "picturesquely", meaning: "một cách đẹp như tranh vẽ", ipa: "/ˌpiktʃə'reskli/" },
+      { id: 224, word: "speciality", meaning: "đặc sản", ipa: "/ˌspeʃi'æləti/" },
+      { id: 225, word: "special", meaning: "đặc biệt; đặc biệt, riêng biệt", ipa: "/'speʃl/" },
+      { id: 226, word: "stretch", meaning: "kéo dài ra", ipa: "/stretʃ/" },
+      { id: 227, word: "unload", meaning: "dỡ hàng", ipa: "/ˌʌn'ləʊd/" },
+      { id: 228, word: "vast", meaning: "rộng lớn, mênh mông, bao la", ipa: "/vɑːst/" },
+      { id: 229, word: "well-trained", meaning: "lành nghề, có tay nghề cao", ipa: "/wel treind/" },
+      { id: 230, word: "enjoyable (enjoyably)", meaning: "thú vị, dễ chịu / một cách thú vị", ipa: "/ɪn'dʒɔɪəbl/ /ɪn'dʒɔɪəbli/" },
+      { id: 231, word: "enjoy", meaning: "thích, tận hưởng", ipa: "/ɪn'dʒɔɪ/" },
+      { id: 232, word: "stay", meaning: "ở lại", ipa: "/steɪ/" },
+      { id: 233, word: "province", meaning: "tỉnh", ipa: "/'prɒvins/" },
+      { id: 234, word: "dragon-snake", meaning: "rồng rắn lên mây", ipa: "/'drægǝn sneik/" },
+      { id: 235, word: "cow", meaning: "con bò", ipa: "/kaʊ/" },
+      { id: 236, word: "poultry", meaning: "gia cầm", ipa: "/'pǝʊltri/" },
+      { id: 237, word: "collect", meaning: "sưu tầm; thu thập; gom lại; thu thập, sưu tầm", ipa: "/kə'lekt/" },
+      { id: 238, word: "collection", meaning: "bộ sưu tập; sự thu thập; bộ sưu tập, sự thu thập", ipa: "/kə'lekʃn/" },
+      { id: 239, word: "collective", meaning: "tập thể; chung", ipa: "/kə'lektiv/" },
+      { id: 240, word: "collector", meaning: "người sưu tầm", ipa: "/kə'lektə(r)/" },
+      { id: 241, word: "collectible = collectable", meaning: "có thể sưu tầm; vật sưu tầm", ipa: "/kə'lektəbl/" },
+      { id: 242, word: "collectively", meaning: "một cách tập thể; một cách tập thể, cùng nhau", ipa: "/kə'lektivli/" },
+      { id: 243, word: "truck", meaning: "xe tải", ipa: "/trʌk/" },
+      { id: 244, word: "surround", meaning: "vây quanh", ipa: "/sə'raʊnd/" },
+      { id: 245, word: "react", meaning: "phản ứng", ipa: "/ri'ækt/" },
+      { id: 246, word: "reaction", meaning: "sự phản ứng", ipa: "/ri'ækʃn/" },
+      { id: 247, word: "reactive", meaning: "có tính phản ứng; phản ứng nhanh", ipa: "/ri'æktiv/" },
+      { id: 248, word: "reactivity", meaning: "tính phản ứng", ipa: "/ˌriːæk'tɪvəti/" },
+      { id: 249, word: "visitor", meaning: "khách tham quan, người đến thăm", ipa: "/'vızıtə(r)/" },
+      { id: 250, word: "visit", meaning: "thăm, tham quan; chuyến thăm", ipa: "/'vɪzɪt/" },
+      { id: 251, word: "visiting", meaning: "đang thăm, đến thăm", ipa: "/'vızıtɪŋ/" },
+      { id: 252, word: "hard working", meaning: "chăm chỉ", ipa: "/hɑːd 'wɜːkɪŋ/" },
+      { id: 253, word: "careful", meaning: "cẩn thận", ipa: "/'keǝfl/" },
+      { id: 254, word: "careless", meaning: "bất cẩn", ipa: "/'keələs/" },
+      { id: 255, word: "care", meaning: "sự chăm sóc, sự cần thận; quan tâm, chăm sóc", ipa: "/keǝ(r)/ (hoặc /ker/)" },
+      { id: 256, word: "caring", meaning: "chu đáo, biết quan tâm", ipa: "/'keǝrɪŋ/" },
+      { id: 257, word: "carefulness", meaning: "sự cẩn thận", ipa: "/'keəflnəs/" },
+      { id: 258, word: "carelessness", meaning: "sự bất cần", ipa: "/'keələsnəs/" },
+      { id: 259, word: "carefully", meaning: "một cách cẩn thận; một cách cẩn thận", ipa: "/'keəfəli/ (hoặc /'kerfəli/)" },
+      { id: 260, word: "carelessly", meaning: "một cách bất cần; một cách bất cần", ipa: "/'keələsli/ (hoặc /'kerləsli/)" },
+      { id: 261, word: "heavily", meaning: "nặng nề, nhiều", ipa: "/'hevɪli/" },
+      { id: 262, word: "heavy", meaning: "nặng", ipa: "/'hevi/" },
+      { id: 263, word: "heaviness", meaning: "sự nặng nề", ipa: "/'hevinəs/" },
+      { id: 264, word: "soundly", meaning: "một cách vững vàng / rõ ràng/ tốt/ hoàn toàn", ipa: "/'saʊndli/" },
+      { id: 265, word: "quietly", meaning: "một cách yên lặng, nhẹ nhàng", ipa: "/'kwaɪǝtli/" },
+      { id: 266, word: "quiet", meaning: "yên tĩnh, trầm lặng", ipa: "/'kwaiǝt/" },
+      { id: 267, word: "quietness", meaning: "sự yên tĩnh", ipa: "/'kwaɪətnəs/" },
+      { id: 268, word: "early", meaning: "sớm", ipa: "/'ɜ:li/" },
+      { id: 269, word: "frequently", meaning: "thường xuyên", ipa: "/'fri:kwǝntli/" },
+      { id: 270, word: "frequent", meaning: "thường xuyên", ipa: "/'friːkwənt/" },
+      { id: 271, word: "frequency", meaning: "tần suất", ipa: "/'friːkwənsi/" },
+      { id: 272, word: "little", meaning: "nhỏ bé, rất ít", ipa: "" },
+      { id: 273, word: "bicycle", meaning: "xe đạp", ipa: "/'baısıkl/" },
+      { id: 274, word: "school bag", meaning: "cặp sách", ipa: "/'skuːl bæg/" },
+      { id: 275, word: "shirt", meaning: "áo", ipa: "" },
+      { id: 276, word: "situate", meaning: "tọa lạc", ipa: "/'sɪtʃueɪt/" },
+      { id: 277, word: "ancient", meaning: "cổ đại", ipa: "/'eɪnʃənt/" },
+      { id: 278, word: "church", meaning: "nhà thờ", ipa: "/tʃɜːtʃ/" },
+      { id: 279, word: "kite-flying", meaning: "thả diều", ipa: "/'kaɪt flaɪɪŋ/" },
+      { id: 280, word: "ferry", meaning: "chiếc phà", ipa: "/'feri/" },
+      { id: 281, word: "sightseeing", meaning: "ngắm cảnh", ipa: "/'saɪtsiːɪŋ/" },
+      { id: 282, word: "canal", meaning: "con kênh", ipa: "/kə'næl/" },
+      { id: 283, word: "get along", meaning: "hòa thuận", ipa: "/ə'lɒŋ/" },
+      { id: 284, word: "rural", meaning: "nông thôn", ipa: "/'ruǝrǝl/" },
+      { id: 285, word: "safety", meaning: "sự an toàn", ipa: "/'seifti/" },
+      { id: 286, word: "safe", meaning: "an toàn", ipa: "/seif/" },
+      { id: 287, word: "safely", meaning: "một cách an toàn", ipa: "/'seifli/" },
+      { id: 288, word: "landscape", meaning: "phong cảnh", ipa: "/'lændskeɪp/" },
+      { id: 289, word: "generous", meaning: "hào phóng, rộng lượng", ipa: "/'dʒenərəs/" },
+      { id: 290, word: "generosity", meaning: "sự hào phóng, lòng", ipa: "/ˌdʒenə'rɒsəti/" },
+      { id: 291, word: "generously", meaning: "một cách hào phóng", ipa: "/'dʒenərəsli/" },
+      { id: 292, word: "climb", meaning: "", ipa: "/klaɪm/" },
+      { id: 293, word: "security", meaning: "sự an ninh, sự bảo mật", ipa: "/si'kjʊǝrǝti/" },
+      { id: 294, word: "secure", meaning: "an toàn, chắc chắn", ipa: "/si'kjʊǝ(r)/" },
+      { id: 295, word: "securely", meaning: "một cách an toàn, chắc chắn", ipa: "/sı'kjʊəli/" },
+      { id: 296, word: "village", meaning: "làng, xã", ipa: "/'vılıdʒ/" },
+      { id: 297, word: "villager", meaning: "dân làng", ipa: "/'vılıdʒər/" },
+      { id: 298, word: "color", meaning: "tô màu, nhuộm; màu", ipa: "/'kʌlər/" },
+      { id: 299, word: "colorful", meaning: "màu sắc; nhiều màu sắc, sặc sỡ", ipa: "/'kʌləfl/" },
+      { id: 300, word: "colorfully", meaning: "một cách sặc sỡ", ipa: "/'kʌləfli/" },
+      { id: 301, word: "peace", meaning: "hòa bình, sự yên bình", ipa: "/pi:s/" },
+      { id: 302, word: "peaceful", meaning: "", ipa: "/'pi:sfl/" },
+      { id: 303, word: "peacefully", meaning: "một cách yên bình, trong hòa bình", ipa: "/'piːsfəli/" },
+      { id: 304, word: "ride", meaning: "cưỡi (ngựa, xe đạp), đi (xe buýt, ô tô); chuyến đi, cuộc đi chơi (bằng xe)", ipa: "/raid/" },
+      { id: 305, word: "rider", meaning: "người cưỡi, người đi xe", ipa: "/'raıdər/" },
+      { id: 306, word: "farm", meaning: "trồng trọt, chăn nuôi; nông trại", ipa: "/fɑ:rm/" },
+      { id: 307, word: "farmer", meaning: "nông dân", ipa: "" },
+      { id: 308, word: "farming", meaning: "nghề nông, sự canh tác; kĩ thuật canh tác", ipa: "/'fɑ:rmɪŋ/ (hoặc /'fɑ:mɪŋ/)" },
+      { id: 309, word: "farmhouse", meaning: "nhà ở nông trại", ipa: "" },
+      { id: 310, word: "develop", meaning: "phát triển", ipa: "/di'velǝp/" },
+      { id: 311, word: "development", meaning: "sự phát triển", ipa: "/di'veləpmənt/" },
+      { id: 312, word: "developer", meaning: "nhà phát triển", ipa: "/dɪ'veləpər/" },
+      { id: 313, word: "developed", meaning: "đã phát triển", ipa: "/dɪ'velǝpt/" },
+      { id: 314, word: "developing", meaning: "đang phát triển", ipa: "/dɪ'veləpɪŋ/" },
+      { id: 315, word: "friend", meaning: "bạn bè", ipa: "/frend/" },
+      { id: 316, word: "friendship", meaning: "tình bạn", ipa: "" },
+      { id: 317, word: "friendly", meaning: "thân thiện", ipa: "/'frendli/" },
+      { id: 318, word: "friendliness", meaning: "sự thân thiện", ipa: "/'frendlinǝs/" },
+      { id: 319, word: "tradition", meaning: "truyền thống; truyền thống, lễ", ipa: "/trǝ'dɪʃn/" },
+      { id: 320, word: "traditional", meaning: "thuộc về truyền thống; thông thường; thuộc về truyền thống, lễ", ipa: "/trə'dıʃənl/" },
+      { id: 321, word: "traditionally", meaning: "theo truyền thống; một cách truyền thống", ipa: "/trə'dıʃənəli/" },
+      { id: 322, word: "activity", meaning: "", ipa: "/æk'tıvəti/" },
+      { id: 323, word: "pick", meaning: "", ipa: "/pik/" },
+      { id: 324, word: "Account", meaning: "Tài khoản", ipa: "/ə'kaʊnt/" },
+      { id: 325, word: "Browse", meaning: "Đọc lướt, tìm (trên mạng)", ipa: "/braʊz/" },
+      { id: 326, word: "Bully", meaning: "Bắt nạt", ipa: "/'bʊli/" },
+      { id: 327, word: "Bullying", meaning: "Sự bắt nạt", ipa: "/'bʊliɪŋ/" },
+      { id: 328, word: "Concentrate", meaning: "Tập trung vào", ipa: "/'kɒnsntreit/" },
+      { id: 329, word: "Connect", meaning: "Nối, Kết", ipa: "/kə'nekt/" },
+      { id: 330, word: "Competition", meaning: "Cuộc thi", ipa: "/ˌkɒmpǝ'tɪʃn/" },
+      { id: 331, word: "Cheat", meaning: "Gian lận", ipa: "/tʃi:t/" },
+      { id: 332, word: "Community Service", meaning: "Dịch vụ cộng đồng", ipa: "/kəˌmju:nəti 'sɜ:rvis/" },
+      { id: 333, word: "Craft", meaning: "Thủ công (đồ, nghề...)", ipa: "/krɑ:ft/" },
+      { id: 334, word: "Discuss", meaning: "Thảo luận", ipa: "/di'skʌs/" },
+      { id: 335, word: "Expectation", meaning: "", ipa: "/ˌekspek'teɪʃn/" },
+      { id: 336, word: "Focused", meaning: "Chuyên tâm, tập trung", ipa: "/'fǝʊkəst/" },
+      { id: 337, word: "Forum", meaning: "Diễn đàn", ipa: "/'fɔ:rəm/" },
+      { id: 338, word: "Log (onto)", meaning: "Đăng nhập", ipa: "/lɒg/" },
+      { id: 339, word: "Mature", meaning: "Chín chắn, trưởng thành", ipa: "/mə'tjʊə(r)/ (hoặc /mə'tʃʊǝ(r)/)" },
+      { id: 340, word: "Media", meaning: "Truyền thông", ipa: "/'mi:diǝ/" },
+      { id: 341, word: "Midterm", meaning: "Giữa kỳ", ipa: "/ˌmid'tɜ:m/" },
+      { id: 342, word: "Notification", meaning: "Sự thông báo", ipa: "/ˌnǝʊtɪfɪ'keɪʃn/" },
+      { id: 343, word: "Peer", meaning: "Bạn đồng lứa", ipa: "/pɪǝr/" },
+      { id: 344, word: "Practical", meaning: "Thực tế; thực tế, thực tiễn", ipa: "/'præktɪkl/" },
+      { id: 345, word: "Post", meaning: "Đăng, bài đăng", ipa: "/pǝʊst/" },
+      { id: 346, word: "Participate in = take part in = join in", meaning: "Tham gia", ipa: "/pɑː'tɪsɪpeɪt/" },
+      { id: 347, word: "Pressure", meaning: "Áp lực", ipa: "/'preʃǝr/" },
+      { id: 348, word: "Prepare (for)", meaning: "Chuẩn bị cho", ipa: "/pri'peǝ/" },
+      { id: 349, word: "Schoolwork", meaning: "Bài trên lớp", ipa: "/'sku:lwɜ:rk/" },
+      { id: 350, word: "Session", meaning: "Tiết học", ipa: "/'seʃn/" },
+      { id: 351, word: "Stress", meaning: "căng thẳng; áp lực", ipa: "/stres/" },
+      { id: 352, word: "Stressful", meaning: "Tạo áp lực", ipa: "/'stresfl/" },
+      { id: 353, word: "Stressed", meaning: "bị căng thẳng", ipa: "/strest/" },
+      { id: 354, word: "stay calm", meaning: "Giữ bình tĩnh", ipa: "/kɑ:m/" },
+      { id: 355, word: "Suit", meaning: "Phù hợp", ipa: "/su:t/" },
+      { id: 356, word: "Turn off", meaning: "Tắt", ipa: "/tɜ:n ɒf/" },
+      { id: 357, word: "tum on (turn on)", meaning: "(mở)", ipa: "" },
+      { id: 358, word: "teamwork", meaning: "Làm việc nhóm", ipa: "/'ti:mwɜ:rk/" },
+      { id: 359, word: "upload", meaning: "Tải lên", ipa: "/ˌʌp'ləʊd/" },
+      { id: 360, word: "user-friendly", meaning: "Thân thiện với người dùng, dễ dùng", ipa: "/ˌjuːzə 'frendli/" },
+      { id: 361, word: "website", meaning: "Trang mạng", ipa: "/'websaɪt/" },
+      { id: 362, word: "concentration", meaning: "sự tập trung", ipa: "/ˌkɒnsn'treɪʃn/" },
+      { id: 363, word: "concentrated", meaning: "tập trung", ipa: "/'kɒnsntreɪtid/" },
+      { id: 364, word: "connected", meaning: "có quan hệ, họ hàng với", ipa: "/kə'nektid/" },
+      { id: 365, word: "connection", meaning: "sự kết nối", ipa: "/kə'nekʃn/" },
+      { id: 366, word: "connectedness", meaning: "có sự liên hệ, liên quan", ipa: "/kə'nektidnəs/" },
+      { id: 367, word: "connective", meaning: "liên kết", ipa: "/kə'nektiv/" },
+      { id: 368, word: "expect", meaning: "mong chờ, kì vọng", ipa: "/ik'spekt/" },
+      { id: 369, word: "expectancy", meaning: "sự mong chờ", ipa: "/ık'spektǝnsi/" },
+      { id: 370, word: "expectance", meaning: "triển vọng", ipa: "/ık'spektəns/" },
+      { id: 371, word: "expectant", meaning: "có tính mong đợi", ipa: "/ık'spektənt/" },
+      { id: 372, word: "maturity", meaning: "tính chín chắn, tính trưởng thành", ipa: "/mə'tʃʊǝrǝti/" },
+      { id: 373, word: "notify", meaning: "thông báo", ipa: "/'nǝʊtɪfai/" },
+      { id: 374, word: "notifiable", meaning: "có thể khai báo", ipa: "/'nǝʊtɪfaɪəbl/" },
+      { id: 375, word: "communal house", meaning: "nhà rông, nhà sinh hoạt cộng đồng", ipa: "/kə'mjuːnl haʊs/" },
+      { id: 376, word: "costume", meaning: "trang phục", ipa: "/'kɒstju:m/" },
+      { id: 377, word: "ethnic", meaning: "thuộc dân tộc; (nhóm) dân tộc", ipa: "/'eθnɪk/" },
+      { id: 378, word: "ethnicity", meaning: "sắc tộc; dân tộc; sắc tộc; nguồn gốc dân tộc", ipa: "/eθ'nɪsǝti/" },
+      { id: 379, word: "ethnologist", meaning: "nhà dân tộc học", ipa: "/eθ'nɒlədʒıst/" },
+      { id: 380, word: "ethnically", meaning: "về mặt dân tộc, sắc tộc; về mặt dân tộc", ipa: "/'eθnıkli/" },
+      { id: 381, word: "feature", meaning: "nét, đặc điểm", ipa: "/'fi:tʃə(r)/" },
+      { id: 382, word: "flute", meaning: "cái sáo (nhạc cụ)", ipa: "/flu:t/" },
+      { id: 383, word: "gong", meaning: "cái cồng, cái chiêng", ipa: "/gɒŋ/" },
+      { id: 384, word: "highland", meaning: "vùng cao nguyên", ipa: "/'haɪlənd/" },
+      { id: 385, word: "livestock", meaning: "gia súc", ipa: "/'laɪvstɒk/" },
+      { id: 386, word: "minority", meaning: "thiểu số", ipa: "/maɪ'nɒrǝti/" },
+      { id: 387, word: "overlook", meaning: "nhìn ra, đối diện", ipa: "/ˌǝʊvə'lʊk/" },
+      { id: 388, word: "post", meaning: "cột", ipa: "/pǝʊst/" },
+      { id: 389, word: "raise", meaning: "chăn nuôi", ipa: "/reiz/" },
+      { id: 390, word: "soil", meaning: "đất trồng", ipa: "/sɔɪl/" },
+      { id: 391, word: "staircase", meaning: "cầu thang bộ", ipa: "/'steǝkeis/" },
+      { id: 392, word: "statue", meaning: "tượng", ipa: "/'stætʃu:/" },
+      { id: 393, word: "stilt house", meaning: "nhà sàn", ipa: "/stilt haʊs/" },
+      { id: 394, word: "terraced", meaning: "có hình bậc thang", ipa: "/'terǝst/" },
+      { id: 395, word: "weave", meaning: "dệt, đan, kết lại", ipa: "/wi:v/" },
+      { id: 396, word: "wooden", meaning: "bằng gỗ", ipa: "/'wʊdn/" },
+      { id: 397, word: "wood", meaning: "gỗ", ipa: "/wʊd/" },
+      { id: 398, word: "woody", meaning: "có nhiều cây gỗ; giống gỗ", ipa: "/'wʊdi/" },
+      { id: 399, word: "bamboo house", meaning: "nhà bằng tre", ipa: "/ˌbæm'bu: haʊs/" },
+      { id: 400, word: "culture", meaning: "văn hóa", ipa: "/'kʌltʃǝ(r)/" },
+      { id: 401, word: "cultural", meaning: "thuộc về văn hóa", ipa: "/'kʌltʃǝrǝl/" },
+      { id: 402, word: "culturally", meaning: "về mặt văn hóa", ipa: "/'kʌltʃərəli/" },
+      { id: 403, word: "musical instrument", meaning: "nhạc cụ", ipa: "/'instrəmənt/" },
+      { id: 404, word: "five-colour sticky rice", meaning: "xôi ngũ sắc", ipa: "/faɪv 'kʌlə(r)/" },
+      { id: 405, word: "gardening", meaning: "việc làm vườn", ipa: "" },
+      { id: 406, word: "garden", meaning: "khu vườn; làm vườn", ipa: "/'gɑ:dn/" },
+      { id: 407, word: "gardener", meaning: "người làm vườn", ipa: "/'gɑ:dnǝ(r)/" },
+      { id: 408, word: "cucumber", meaning: "dưa chuột", ipa: "/'kjuːkʌmbǝ(r)/" },
+      { id: 409, word: "lowland", meaning: "vùng đất thấp", ipa: "/'ləʊlənd/" },
+      { id: 410, word: "community meeting", meaning: "họp mặt cộng đồng", ipa: "/kə'mju:nəti 'mi:tɪŋ/" },
+      { id: 411, word: "traditional culture", meaning: "văn hóa truyền thống", ipa: "/trə'dıʃənl 'kʌltʃǝ(r)/" },
+      { id: 412, word: "play an important role in", meaning: "đóng vai trò quan trọng trong", ipa: "/im'pɔːtnt/" },
+      { id: 413, word: "boarding school", meaning: "", ipa: "" },
+      { id: 414, word: "documentary", meaning: "thuộc tài liệu", ipa: "/ˌdɒkju'mentri/" },
+      { id: 415, word: "local market", meaning: "chợ địa phương", ipa: "/'mɑ:kɪt/" },
+      { id: 416, word: "festival", meaning: "lễ hội; hội, lễ", ipa: "/'festivl/" },
+      { id: 417, word: "farming technique", meaning: "kĩ thuật canh tác", ipa: "/'fɑ:mɪŋ tek'ni:k/" },
+      { id: 418, word: "enrich", meaning: "làm giàu; làm phong phú", ipa: "/in'ritʃ/" },
+      { id: 419, word: "rich", meaning: "giàu có; phong phú", ipa: "/ritʃ/" },
+      { id: 420, word: "enrichment", meaning: "sự làm giàu; sự làm phong phú", ipa: "/in'ritʃmənt/" },
+      { id: 421, word: "plantation", meaning: "đồn điền", ipa: "/plɑ:n'teɪʃn/" },
+      { id: 422, word: "waterwheel", meaning: "bánh xe nước (guồng nước)", ipa: "/'wɔ:təwi:l/" },
+      { id: 423, word: "colourful picture", meaning: "bức tranh đầy màu sắc", ipa: "/'kʌləfl 'piktʃə(r)/" },
+      { id: 424, word: "traditional game", meaning: "trò chơi truyền thống", ipa: "/trə'dıʃənl geim/" },
+      { id: 425, word: "open fire", meaning: "bếp lửa, ngọn lửa đang cháy", ipa: "/'ǝʊpən 'faiǝ(r)/" },
+      { id: 426, word: "make from", meaning: "được làm từ vật liệu gì", ipa: "/meik/" },
+      { id: 427, word: "allow", meaning: "cho phép ai làm gì", ipa: "/ə'laʊ/" },
+      { id: 428, word: "allowance", meaning: "sự cho phép", ipa: "/ə'laʊəns/" },
+      { id: 429, word: "allowable", meaning: "được phép; có thể chấp nhận", ipa: "/ə'laʊəbl/" },
+      { id: 430, word: "catching fish", meaning: "hành động bắt cá", ipa: "/'kætʃɪŋ fɪʃ/" },
+      { id: 431, word: "story", meaning: "câu chuyện", ipa: "" },
+      { id: 432, word: "go down", meaning: "đi xuống, giảm", ipa: "/daʊn/" },
+      { id: 433, word: "folk song", meaning: "dân ca", ipa: "/'fǝʊk sɒŋ/" },
+      { id: 434, word: "go up", meaning: "đi lên, tăng", ipa: "/gəʊ/" },
+      { id: 435, word: "remote area", meaning: "vùng sâu vùng xa", ipa: "/rı'mǝʊt 'eəriə/" },
+      { id: 436, word: "attend", meaning: "tham dự", ipa: "/ǝ'tend/" },
+      { id: 437, word: "attendance", meaning: "sự tham dự; sự có mặt", ipa: "/ǝ'tendəns/" },
+      { id: 438, word: "attendant", meaning: "người phục vụ; nhân viên", ipa: "/ǝ'tendənt/" },
+      { id: 439, word: "attentive", meaning: "chăm chú; chú ý", ipa: "/ǝ'tentiv/" },
+      { id: 440, word: "attentively", meaning: "một cách chăm chú", ipa: "/ə'tentivli/" },
+      { id: 441, word: "industrial tree", meaning: "cây công nghiệp", ipa: "/ɪn'dʌstriəl tri:/" },
+      { id: 442, word: "mainly", meaning: "chủ yếu, phần lớn", ipa: "/'meɪnli/" },
+      { id: 443, word: "main", meaning: "chính, chủ yếu", ipa: "/mein/" },
+      { id: 444, word: "range", meaning: "phạm vi", ipa: "/reindʒ/" },
+      { id: 445, word: "block", meaning: "khối", ipa: "/blɒk/" },
+      { id: 446, word: "economy", meaning: "nền kinh tế", ipa: "/ɪ'kɒnəmi/" },
+      { id: 447, word: "economic", meaning: "thuộc về kinh tế", ipa: "/ˌiːkə'nɒmik/" },
+      { id: 448, word: "economical", meaning: "tiết kiệm", ipa: "/ˌi:kə'nɒmıkl/" },
+      { id: 449, word: "economist", meaning: "nhà kinh tế học", ipa: "/ɪ'kɒnǝmist/" },
+      { id: 450, word: "economically", meaning: "về mặt kinh tế", ipa: "/ˌi:kə'nɒmikli/" },
+      { id: 451, word: "ethnic group", meaning: "nhóm dân tộc", ipa: "/'eθnɪk gru:p/" },
+      { id: 452, word: "housework", meaning: "công việc nhà", ipa: "/'haʊswɜːk/" },
+      { id: 453, word: "complicate", meaning: "làm phức tạp", ipa: "/'kɒmplikeit/" },
+      { id: 454, word: "complicated", meaning: "tinh vi, phức tạp", ipa: "" },
+      { id: 455, word: "complication", meaning: "sự phức tạp, sự rắc rối", ipa: "/ˌkɒmpli'keɪʃn/" },
+      { id: 456, word: "ethnological", meaning: "thuộc về dân tộc học", ipa: "/ˌeθnə'lɒdʒıkl/" },
+      { id: 457, word: "curious", meaning: "tò mò, muốn tìm hiểu", ipa: "" },
+      { id: 458, word: "curiously", meaning: "tò mò, hiếu kỳ", ipa: "/'kjʊəriəsli/" },
+      { id: 459, word: "curiousness", meaning: "tính tò mò, tò mò", ipa: "/'kjʊəriəsnəs/" },
+      { id: 460, word: "curiosity", meaning: "sự tò mò, tính tò mò", ipa: "/ˌkjʊəri'ɒsəti/" },
+      { id: 461, word: "traditionalism", meaning: "chủ nghĩa truyền thống", ipa: "/trə'dıʃənəlızəm/" },
+      { id: 462, word: "traditionalist", meaning: "người theo chủ nghĩa truyền thống", ipa: "/trə'dıʃənəlist/" },
+      { id: 463, word: "acrobatics", meaning: "xiếc, các động tác nhào lộn", ipa: "/ˌækrə'bætiks/" },
+      { id: 464, word: "admirer", meaning: "người ngưỡng mộ", ipa: "/əd'maıərə(r)/" },
+      { id: 465, word: "admiring", meaning: "đầy ngưỡng mộ", ipa: "/ǝd'maɪǝrɪŋ/" },
+      { id: 466, word: "bad spirits", meaning: "điều xấu xa, tà ma", ipa: "/bæd 'spirits/" },
+      { id: 467, word: "bamboo pole", meaning: "cây nêu", ipa: "/ˌbæm'bu: pəʊl/" },
+      { id: 468, word: "carp", meaning: "con cá chép", ipa: "/kɑ:p/" },
+      { id: 469, word: "coastal", meaning: "thuộc miền ven biển, duyên hải", ipa: "/'kǝʊstl/" },
+      { id: 470, word: "ceremony", meaning: "nghi thức, nghi lễ", ipa: "/'serəməni/" },
+      { id: 471, word: "chase away", meaning: "xua đuổi", ipa: "/tʃeis/" },
+      { id: 472, word: "decorated", meaning: "được trang trí", ipa: "/'dekǝreitɪd/" },
+      { id: 473, word: "family bonding", meaning: "sự gắn kết tình cảm gia đình", ipa: "/'fæməli 'bɒndɪŋ/" },
+      { id: 474, word: "family reunion", meaning: "cuộc sum họp gia đình", ipa: "/'fæməli ri:'juːniǝn/" },
+      { id: 475, word: "festival goer", meaning: "người đi xem lễ hội", ipa: "/'festivl gǝʊə(r)/" },
+      { id: 476, word: "lantern", meaning: "đèn lồng", ipa: "/'læntən/" },
+      { id: 477, word: "longevity", meaning: "sự sống lâu, tuổi thọ", ipa: "/lɒn'dʒevǝti/" },
+      { id: 478, word: "martial art", meaning: "võ thuật", ipa: "/ˌmɑːʃl 'ɑ:t/" },
+      { id: 479, word: "monk", meaning: "nhà sư", ipa: "/mʌŋk/" },
+      { id: 480, word: "offering", meaning: "lễ vật, đồ cúng, vật dâng lên", ipa: "/'ɒfərɪŋ/" },
+      { id: 481, word: "ornamental tree", meaning: "cây cảnh", ipa: "" },
+      { id: 482, word: "pray", meaning: "cầu nguyện, lễ bái", ipa: "/preɪ/" },
+      { id: 483, word: "release", meaning: "thả", ipa: "/rɪ'li:s/" },
+      { id: 484, word: "table manners", meaning: "phép tắc ăn uống", ipa: "/'teibl mænǝz/" },
+      { id: 485, word: "worship", meaning: "thờ phụng, tôn kính, tôn sùng", ipa: "/'wɜ:ʃip/" },
+      { id: 486, word: "young rice", meaning: "cốm", ipa: "/jʌŋ rais/" },
+      { id: 487, word: "bloom", meaning: "nở", ipa: "/blu:m/" },
+      { id: 488, word: "bad luck", meaning: "xui xẻo", ipa: "/bæd lʌk/" },
+      { id: 489, word: "wedding ceremony", meaning: "lễ cưới", ipa: "/'wedɪŋ/" },
+      { id: 490, word: "food", meaning: "đồ ăn", ipa: "/fu:d/" },
+      { id: 491, word: "lion dance", meaning: "múa lân / múa sư tử", ipa: "/'laiǝn dɑ:ns/" },
+      { id: 492, word: "celebration", meaning: "lễ kỷ niệm, sự ăn mừng", ipa: "/ˌseli'breɪʃn/" },
+      { id: 493, word: "celebrate", meaning: "tổ chức, kỷ niệm, ăn mừng", ipa: "" },
+      { id: 494, word: "celebrated", meaning: "nổi tiếng", ipa: "/'selibreɪtɪd/" },
+      { id: 495, word: "celebratory", meaning: "mang tính ăn mừng, dùng để kỷ niệm", ipa: "/ˌselə'breitəri/" },
+      { id: 496, word: "celebrant", meaning: "người tham gia/chủ trì buổi lễ", ipa: "" },
+      { id: 497, word: "in addition", meaning: "ngoài ra", ipa: "" },
+      { id: 498, word: "spring roll", meaning: "chả giò", ipa: "/sprɪŋ 'rǝʊl/" },
+      { id: 499, word: "wake up", meaning: "thức dậy", ipa: "/weik/" },
+      { id: 500, word: "take place", meaning: "diễn ra", ipa: "/teik pleis/" },
+      { id: 501, word: "next to", meaning: "ở cạnh", ipa: "/nekst/" },
+      { id: 502, word: "value", meaning: "giá trị; coi trọng, đánh giá cao", ipa: "/'vælju:/" },
+      { id: 503, word: "valuation", meaning: "sự định giá, việc đánh giá giá trị", ipa: "/ˌvælju'eɪʃn/" },
+      { id: 504, word: "valuable", meaning: "có giá trị, quý giá", ipa: "/'væljuəbl/" },
+      { id: 505, word: "valueless", meaning: "không có giá trị", ipa: "/'vælju:ləs/" },
+      { id: 506, word: "laughter", meaning: "tiếng cười", ipa: "/'lɑ:ftə(r)/" },
+      { id: 507, word: "laugh", meaning: "cười", ipa: "/lɑ:f/" },
+      { id: 508, word: "laugher", meaning: "tiếng cười", ipa: "/'lɑ:ftə(r)/" },
+      { id: 509, word: "laughing", meaning: "", ipa: "/'lɑ:fɪŋ/" },
+      { id: 510, word: "laughable", meaning: "buồn cười, lố bịch, đáng cười", ipa: "/'lɑ:fəbl/" },
+      { id: 511, word: "laughably", meaning: "một cách buồn cười / lố bịch", ipa: "/'lɑːfəbli/" },
+      { id: 512, word: "laughingly", meaning: "vừa cười vừa nói/làm", ipa: "" },
+      { id: 513, word: "take part in", meaning: "tham gia", ipa: "/pɑːt/" },
+      { id: 514, word: "come up with", meaning: "nghĩ ra, nảy ra", ipa: "/kʌm/" },
+      { id: 515, word: "bowl", meaning: "bát, tô", ipa: "/bǝʊl/" },
+      { id: 516, word: "chopstick", meaning: "đũa", ipa: "/'tʃɒpstik/" },
+      { id: 517, word: "look forward to", meaning: "mong đợi", ipa: "" },
+      { id: 518, word: "boat race", meaning: "đua thuyền", ipa: "/bəʊt reis/" },
+      { id: 519, word: "release a duck", meaning: "thả vịt", ipa: "/rɪ'li:s dʌk/" },
+      { id: 520, word: "atmosphere", meaning: "bầu khí quyển; bầu không khí", ipa: "/'ætməsfiə(r)/" },
+      { id: 521, word: "atmospheric", meaning: "thuộc về khí quyển; tạo cảm giác không khí đặc biệt", ipa: "/ˌætməs'ferik/" },
+      { id: 522, word: "steamed chicken", meaning: "thịt gà hấp", ipa: "/sti:md 'tʃɪkɪn/" },
+      { id: 523, word: "tourist", meaning: "du khách", ipa: "/'tʊǝrist/ /'tɔ:rist/" },
+      { id: 524, word: "tour", meaning: "chuyến tham quan; đi tham quan", ipa: "/tʊǝ(r)/ /tɔː(r)/" },
+      { id: 525, word: "tourism", meaning: "ngành du lịch, hoạt động du lịch", ipa: "/'tʊǝrizəm/ (hoặc /'tɔ:rizəm/)" },
+      { id: 526, word: "touristy", meaning: "đông khách du lịch; mang tính du lịch", ipa: "/'tʊǝristi/ (hoặc /'tɔ:risti/)" },
+      { id: 527, word: "temple", meaning: "ngôi đền", ipa: "" },
+      { id: 528, word: "litter", meaning: "rác", ipa: "/'litə(r)/" },
+      { id: 529, word: "practise", meaning: "luyện tập, thực hành", ipa: "/'præktis/" },
+      { id: 530, word: "practice", meaning: "sự luyện tập, việc thực hành", ipa: "/'præktis/" },
+      { id: 531, word: "practised", meaning: "thành thạo, có kinh nghiệm", ipa: "/'præktist/" },
+      { id: 532, word: "practising", meaning: "đang hành nghề", ipa: "/'præktɪsɪŋ/" },
+      { id: 533, word: "practitioner", meaning: "người hành nghề, người thực hành chuyên môn", ipa: "/præk'tɪʃənər/" },
+      { id: 534, word: "practically", meaning: "một cách thực tế; gần như", ipa: "/'præktɪkli/" },
+      { id: 535, word: "ancestor", meaning: "tổ tiên", ipa: "" },
+      { id: 536, word: "stay out", meaning: "ở ngoài", ipa: "/steɪ/" },
+      { id: 537, word: "pagoda", meaning: "chùa", ipa: "/pə'gəʊdə/" },
+      { id: 538, word: "raise one's awareness", meaning: "nâng cao nhận thức của ai", ipa: "/reiz 'weənəs/" },
+      { id: 539, word: "preserve", meaning: "bảo tồn, giữ gìn, bảo quản", ipa: "/pri'zɜ:v/" },
+      { id: 540, word: "preservation", meaning: "sự bảo tồn, sự giữ gìn, sự bảo quản", ipa: "/ˌprezə'veɪʃn/" },
+      { id: 541, word: "preservative", meaning: "chất bảo quản; có tác dụng bảo quản", ipa: "/pri'zɜ:vətiv/" },
+      { id: 542, word: "preserver", meaning: "người bảo tồn, người gìn giữ", ipa: "/pri'zɜ:və(r)/" },
+      { id: 543, word: "recipe", meaning: "công thức", ipa: "/'resǝpi/" },
+      { id: 544, word: "festive", meaning: "mang tính lễ hội, vui tươi", ipa: "/'festiv/" }
+    ];
+
+    // =========================================================================
+    // 2. QUẢN LÝ TRẠNG THÁI & LƯU TRỮ LOCALSTORAGE
+    // =========================================================================
+    const STORAGE_KEYS = {
+      MASTERED: 'gs8_ck1_mastered_v1',
+      WRONG: 'gs8_ck1_wrong_v1',
+      THEME: 'gs8_ck1_theme_v1'
+    };
+
+    let masteredSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.MASTERED) || '[]'));
+    let wrongSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.WRONG) || '[]'));
+
+    let currentTab = 'list';
+    let currentStage = 'all';
+    let searchQuery = '';
+
+    // State cho Flashcard
+    let fcDeck = [];
+    let fcIndex = 0;
+    let fcFlipped = false;
+    let fcEnFirst = true;
+
+    // State cho Quiz
+    let quizList = [];
+    let quizIndex = 0;
+    let quizScore = 0;
+    let quizAnswered = false;
+    let currentQuizObj = null;
+
+    // State cho Typing
+    let typingList = [];
+    let typingIndex = 0;
+    let typingScore = 0;
+    let typingAnswered = false;
+
+    // State cho Matching
+    let matchPairs = [];
+    let selectedEnId = null;
+    let selectedViId = null;
+    let matchedIds = new Set();
+    let matchScore = 0;
+    let matchSeconds = 0;
+    let matchTimerInterval = null;
+
+    function saveProgress() {
+      localStorage.setItem(STORAGE_KEYS.MASTERED, JSON.stringify([...masteredSet]));
+      localStorage.setItem(STORAGE_KEYS.WRONG, JSON.stringify([...wrongSet]));
+      updateGlobalStats();
+    }
+
+    function updateGlobalStats() {
+      const total = VOCAB_DATA.length;
+      const masteredCount = masteredSet.size;
+      const pct = Math.round((masteredCount / total) * 100);
+
+      document.getElementById('global-progress-text').textContent = `${masteredCount} / ${total} (${pct}%)`;
+      document.getElementById('global-progress-bar').style.width = `${pct}%`;
+      document.getElementById('wrong-count-badge').textContent = wrongSet.size;
+    }
+
+    // =========================================================================
+    // 3. BỘ LỌC DỮ LIỆU THÔNG MINH THEO CHẶNG & TÌM KIẾM
+    // =========================================================================
+    function getFilteredVocab(requireValidMeaning = false) {
+      let list = VOCAB_DATA;
+
+      if (currentStage === 'wrong') {
+        list = list.filter(item => wrongSet.has(item.id));
+      } else if (currentStage === 'unmastered') {
+        list = list.filter(item => !masteredSet.has(item.id));
+      } else if (currentStage.startsWith('stage-')) {
+        const stageNum = parseInt(currentStage.split('-')[1], 10);
+        const startId = (stageNum - 1) * 50 + 1;
+        const endId = stageNum * 50;
+        list = list.filter(item => item.id >= startId && item.id <= endId);
+      }
+
+      if (searchQuery.trim() !== '') {
+        const q = searchQuery.trim().toLowerCase();
+        list = list.filter(item =>
+          item.word.toLowerCase().includes(q) ||
+          item.meaning.toLowerCase().includes(q) ||
+          String(item.id) === q
+        );
+      }
+
+      if (requireValidMeaning) {
+        list = list.filter(item => item.meaning && item.meaning.trim() !== '');
+      }
+
+      return list;
+    }
+
+    function handleStageChange(val) {
+      currentStage = val;
+      refreshCurrentView();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val;
+      const clearBtn = document.getElementById('btn-clear-search');
+      if (val.trim()) clearBtn.classList.remove('hidden');
+      else clearBtn.classList.add('hidden');
+      refreshCurrentView();
+    }
+
+    function clearSearch() {
+      document.getElementById('search-input').value = '';
+      handleSearch('');
+    }
+
+    function resetFilters() {
+      currentStage = 'all';
+      document.getElementById('stage-select').value = 'all';
+      clearSearch();
+    }
+
+    function selectWrongFilter() {
+      if (wrongSet.size === 0) {
+        showToast('🎉 Tuyệt vời! Bạn chưa có từ nào bị làm sai.');
+        return;
+      }
+      currentStage = 'wrong';
+      document.getElementById('stage-select').value = 'wrong';
+      refreshCurrentView();
+      showToast(`Đang lọc ${wrongSet.size} từ làm sai để ôn tập.`);
+    }
+
+    function refreshCurrentView() {
+      if (currentTab === 'list') renderVocabTable();
+      else if (currentTab === 'flashcard') initFlashcards();
+      else if (currentTab === 'quiz') initQuiz();
+      else if (currentTab === 'typing') initTyping();
+      else if (currentTab === 'matching') initMatchingGame();
+    }
+
+    // =========================================================================
+    // 4. PHÁT ÂM WEB SPEECH API
+    // =========================================================================
+    function cleanWordForSpeech(rawWord) {
+      // Loại bỏ các chú thích từ loại trong ngoặc như (n), (adj), hoặc phần sau dấu =
+      let cleaned = rawWord.split('=')[0].trim();
+      cleaned = cleaned.replace(/\([^)]*\)/g, '').trim();
+      if (cleaned.startsWith('tum on')) cleaned = 'turn on';
+      return cleaned;
+    }
+
+    function speakText(rawText) {
+      if (!('speechSynthesis' in window)) {
+        showToast('Trình duyệt của bạn không hỗ trợ phát âm tự động.');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const text = cleanWordForSpeech(rawText);
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = document.getElementById('voice-accent').value || 'en-GB';
+      utterance.rate = 0.92;
+      window.speechSynthesis.speak(utterance);
+    }
+
+    // =========================================================================
+    // 5. CHUYỂN ĐỔI TAB CHẾ ĐỘ HỌC
+    // =========================================================================
+    function switchTab(tabName) {
+      currentTab = tabName;
+      const tabs = ['list', 'flashcard', 'quiz', 'typing', 'matching'];
+
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        const view = document.getElementById(`view-${t}`);
+        if (t === tabName) {
+          btn.className = 'tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-brand-600 text-white shadow-sm';
+          view.classList.remove('hidden');
+        } else {
+          btn.className = 'tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700';
+          view.classList.add('hidden');
+        }
+      });
+
+      if (tabName !== 'matching' && matchTimerInterval) {
+        clearInterval(matchTimerInterval);
+      }
+
+      refreshCurrentView();
+    }
+
+    // =========================================================================
+    // 6. TAB 1: DANH SÁCH & TRA CỨU
+    // =========================================================================
+    function renderVocabTable() {
+      const list = getFilteredVocab(false);
+      const tbody = document.getElementById('vocab-table-body');
+      const emptyState = document.getElementById('empty-list-state');
+
+      document.getElementById('list-count').textContent = list.length;
+      const masteredInGroup = list.filter(item => masteredSet.has(item.id)).length;
+      document.getElementById('list-mastered-count').textContent = `${masteredInGroup} / ${list.length}`;
+
+      if (list.length === 0) {
+        tbody.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      tbody.innerHTML = list.map(item => {
+        const isMastered = masteredSet.has(item.id);
+        const isWrong = wrongSet.has(item.id);
+        const meaningDisplay = item.meaning
+          ? `<span class="text-slate-700 dark:text-slate-200 font-medium">${escapeHtml(item.meaning)}</span>`
+          : `<span class="italic text-slate-400 dark:text-slate-500 text-xs">(Chưa cập nhật nghĩa trong tài liệu)</span>`;
+
+        const ipaDisplay = item.ipa
+          ? `<span class="font-mono text-xs sm:text-sm text-brand-600 dark:text-brand-400">${escapeHtml(item.ipa)}</span>`
+          : `<span class="text-slate-300 dark:text-slate-600">—</span>`;
+
+        return `
+          <tr class="hover:bg-slate-50/90 dark:hover:bg-slate-800/50 transition ${isMastered ? 'bg-emerald-50/30 dark:bg-emerald-950/10' : ''}">
+            <td class="py-3 px-4 text-center font-mono text-xs text-slate-400 font-semibold">${item.id}</td>
+            <td class="py-3 px-4">
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-900 dark:text-white text-base">${escapeHtml(item.word)}</span>
+                ${isWrong ? '<span class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300">Sai</span>' : ''}
+              </div>
+            </td>
+            <td class="py-3 px-4">${ipaDisplay}</td>
+            <td class="py-3 px-4">${meaningDisplay}</td>
+            <td class="py-3 px-4">
+              <div class="flex items-center justify-center gap-1.5">
+                <button onclick="speakText('${escapeAttr(item.word)}')" title="Phát âm" class="p-2 rounded-lg bg-slate-100 hover:bg-brand-100 dark:bg-slate-800 dark:hover:bg-brand-900/60 text-slate-600 dark:text-slate-300 hover:text-brand-600 transition">
+                  🔊
+                </button>
+                <button onclick="toggleMastered(${item.id})" title="${isMastered ? 'Bỏ đánh dấu đã thuộc' : 'Đánh dấu đã thuộc'}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+                  isMastered
+                    ? 'bg-emerald-600 text-white hover:bg-emerald-700'
+                    : 'bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 dark:bg-slate-800 dark:text-slate-300'
+                }">
+                  ${isMastered ? '✓ Đã thuộc' : 'Thuộc'}
+                </button>
+                <button onclick="toggleWrong(${item.id})" title="${isWrong ? 'Xóa khỏi mục làm sai' : 'Thêm vào mục cần ôn lại'}" class="p-1.5 rounded-lg text-xs font-semibold transition ${
+                  isWrong
+                    ? 'bg-rose-600 text-white'
+                    : 'bg-slate-100 text-slate-400 hover:text-rose-600 dark:bg-slate-800'
+                }">
+                  ⚠️
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function toggleMastered(id) {
+      if (masteredSet.has(id)) {
+        masteredSet.delete(id);
+      } else {
+        masteredSet.add(id);
+        wrongSet.delete(id); // Đã thuộc thì tự gỡ khỏi danh sách sai
+      }
+      saveProgress();
+      renderVocabTable();
+    }
+
+    function toggleWrong(id) {
+      if (wrongSet.has(id)) {
+        wrongSet.delete(id);
+      } else {
+        wrongSet.add(id);
+      }
+      saveProgress();
+      renderVocabTable();
+    }
+
+    function markCurrentStageMastered(status) {
+      const list = getFilteredVocab(false);
+      list.forEach(item => {
+        if (status) {
+          masteredSet.add(item.id);
+          wrongSet.delete(item.id);
+        } else {
+          masteredSet.delete(item.id);
+        }
+      });
+      saveProgress();
+      renderVocabTable();
+      showToast(status ? `Đã đánh dấu thuộc ${list.length} từ!` : `Đã bỏ đánh dấu ${list.length} từ.`);
+    }
+
+    // =========================================================================
+    // 7. TAB 2: FLASHCARD LẬT THẺ 3D
+    // =========================================================================
+    function initFlashcards() {
+      fcDeck = [...getFilteredVocab(false)];
+      fcIndex = 0;
+      fcFlipped = false;
+      renderFlashcard();
+    }
+
+    function renderFlashcard() {
+      const inner = document.getElementById('fc-inner');
+      inner.classList.remove('rotate-y-180');
+      fcFlipped = false;
+
+      if (fcDeck.length === 0) {
+        document.getElementById('fc-counter').textContent = '0 / 0';
+        document.getElementById('fc-front-main').textContent = 'Không có thẻ nào';
+        document.getElementById('fc-front-sub').textContent = 'Hãy chọn chặng khác hoặc đặt lại bộ lọc';
+        document.getElementById('fc-back-main').textContent = 'Trống';
+        document.getElementById('fc-back-sub').textContent = '';
+        return;
+      }
+
+      const item = fcDeck[fcIndex];
+      const isMastered = masteredSet.has(item.id);
+      const isWrong = wrongSet.has(item.id);
+
+      document.getElementById('fc-counter').textContent = `Thẻ ${fcIndex + 1} / ${fcDeck.length}`;
+      document.getElementById('fc-front-stt').textContent = `STT #${item.id}`;
+      document.getElementById('fc-back-stt').textContent = `STT #${item.id}`;
+
+      const statusBadge = document.getElementById('fc-status-badge');
+      if (isMastered) {
+        statusBadge.textContent = '✓ Đã thuộc';
+        statusBadge.className = 'text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300';
+      } else if (isWrong) {
+        statusBadge.textContent = '⚠️ Cần ôn lại';
+        statusBadge.className = 'text-xs font-semibold px-2.5 py-1 rounded-full bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300';
+      } else {
+        statusBadge.textContent = 'Chưa thuộc';
+        statusBadge.className = 'text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      }
+
+      const meaningText = item.meaning || '(Chưa cập nhật nghĩa trong tài liệu)';
+
+      if (fcEnFirst) {
+        document.getElementById('fc-front-main').textContent = item.word;
+        document.getElementById('fc-front-sub').textContent = item.ipa || '';
+        document.getElementById('fc-back-main').textContent = meaningText;
+        document.getElementById('fc-back-sub').innerHTML = `${escapeHtml(item.word)} ${item.ipa ? `• <span class="font-mono text-brand-600 dark:text-brand-400">${escapeHtml(item.ipa)}</span>` : ''}`;
+      } else {
+        document.getElementById('fc-front-main').textContent = meaningText;
+        document.getElementById('fc-front-sub').textContent = 'Nhấn để xem từ tiếng Anh';
+        document.getElementById('fc-back-main').textContent = item.word;
+        document.getElementById('fc-back-sub').innerHTML = `<span class="font-mono text-brand-600 dark:text-brand-400">${escapeHtml(item.ipa || '')}</span>`;
+      }
+    }
+
+    function flipCard() {
+      if (fcDeck.length === 0) return;
+      fcFlipped = !fcFlipped;
+      const inner = document.getElementById('fc-inner');
+      if (fcFlipped) inner.classList.add('rotate-y-180');
+      else inner.classList.remove('rotate-y-180');
+    }
+
+    function nextFlashcard() {
+      if (fcDeck.length === 0) return;
+      fcIndex = (fcIndex + 1) % fcDeck.length;
+      renderFlashcard();
+    }
+
+    function prevFlashcard() {
+      if (fcDeck.length === 0) return;
+      fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
+      renderFlashcard();
+    }
+
+    function toggleFlashcardDirection() {
+      fcEnFirst = !fcEnFirst;
+      document.getElementById('btn-fc-dir').textContent = fcEnFirst
+        ? '🔄 Mặt trước: Tiếng Anh'
+        : '🔄 Mặt trước: Nghĩa Việt';
+      renderFlashcard();
+    }
+
+    function shuffleFlashcards() {
+      fcDeck = shuffleArray(fcDeck);
+      fcIndex = 0;
+      renderFlashcard();
+      showToast('🔀 Đã xáo trộn thứ tự các thẻ Flashcard!');
+    }
+
+    function speakCurrentFlashcard() {
+      if (fcDeck.length === 0) return;
+      speakText(fcDeck[fcIndex].word);
+    }
+
+    function markFlashcardStatus(isKnown) {
+      if (fcDeck.length === 0) return;
+      const item = fcDeck[fcIndex];
+      if (isKnown) {
+        masteredSet.add(item.id);
+        wrongSet.delete(item.id);
+        showToast(`✓ Đã lưu "${item.word}" vào mục Đã thuộc.`);
+      } else {
+        masteredSet.delete(item.id);
+        wrongSet.add(item.id);
+        showToast(`⚠️ Đã thêm "${item.word}" vào danh sách Cần ôn lại.`);
+      }
+      saveProgress();
+      nextFlashcard();
+    }
+
+    // Phím tắt bàn phím cho Flashcard
+    document.addEventListener('keydown', (e) => {
+      if (currentTab !== 'flashcard') return;
+      if (document.activeElement.tagName === 'INPUT' || document.activeElement.tagName === 'SELECT') return;
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        flipCard();
+      } else if (e.code === 'ArrowRight') {
+        e.preventDefault();
+        nextFlashcard();
+      } else if (e.code === 'ArrowLeft') {
+        e.preventDefault();
+        prevFlashcard();
+      }
+    });
+
+    // =========================================================================
+    // 8. TAB 3: TRẮC NGHIỆM (MULTIPLE CHOICE)
+    // =========================================================================
+    function initQuiz() {
+      const validPool = getFilteredVocab(true);
+      const summaryEl = document.getElementById('quiz-summary');
+      const cardEl = document.getElementById('quiz-card');
+
+      summaryEl.classList.add('hidden');
+      cardEl.classList.remove('hidden');
+
+      if (validPool.length < 4) {
+        // Nếu nhóm đang lọc ít hơn 4 từ có nghĩa hợp lệ, bổ sung phương án nhiễu từ toàn bộ bộ từ
+        if (validPool.length === 0) {
+          document.getElementById('quiz-question-text').textContent = 'Không đủ từ có nghĩa hợp lệ trong mục này';
+          document.getElementById('quiz-question-ipa').textContent = 'Hãy chọn chặng khác để làm trắc nghiệm';
+          document.getElementById('quiz-options').innerHTML = '';
+          document.getElementById('quiz-feedback').classList.add('hidden');
+          document.getElementById('btn-quiz-next').classList.add('hidden');
+          return;
+        }
+      }
+
+      const shuffled = shuffleArray([...validPool]);
+      quizList = shuffled.slice(0, Math.min(15, shuffled.length));
+      quizIndex = 0;
+      quizScore = 0;
+      renderQuizQuestion();
+    }
+
+    function renderQuizQuestion() {
+      quizAnswered = false;
+      const item = quizList[quizIndex];
+      const modePref = document.getElementById('quiz-mode-select').value;
+      const isEnToVi = modePref === 'en-vi' ? true : (modePref === 'vi-en' ? false : Math.random() > 0.5);
+
+      currentQuizObj = { item, isEnToVi };
+
+      document.getElementById('quiz-progress').textContent = `${quizIndex + 1} / ${quizList.length}`;
+      document.getElementById('quiz-score').textContent = quizScore;
+      document.getElementById('quiz-feedback').classList.add('hidden');
+      document.getElementById('btn-quiz-next').classList.add('hidden');
+
+      const speakBtn = document.getElementById('quiz-speak-btn');
+      if (isEnToVi) {
+        document.getElementById('quiz-q-label').textContent = `Câu ${quizIndex + 1} (STT #${item.id}) • Chọn nghĩa tiếng Việt đúng`;
+        document.getElementById('quiz-question-text').textContent = item.word;
+        document.getElementById('quiz-question-ipa').textContent = item.ipa || '';
+        speakBtn.classList.remove('hidden');
+      } else {
+        document.getElementById('quiz-q-label').textContent = `Câu ${quizIndex + 1} (STT #${item.id}) • Chọn từ tiếng Anh tương ứng`;
+        document.getElementById('quiz-question-text').textContent = item.meaning;
+        document.getElementById('quiz-question-ipa').textContent = '';
+        speakBtn.classList.add('hidden');
+      }
+
+      // Tạo 3 phương án nhiễu từ toàn bộ từ có nghĩa hợp lệ
+      const allValid = VOCAB_DATA.filter(v => v.meaning && v.meaning.trim() !== '' && v.id !== item.id);
+      const distractors = shuffleArray(allValid).slice(0, 3);
+      const options = shuffleArray([item, ...distractors]);
+
+      const optionsContainer = document.getElementById('quiz-options');
+      optionsContainer.innerHTML = options.map((opt, idx) => {
+        const label = String.fromCharCode(65 + idx);
+        const text = isEnToVi ? opt.meaning : opt.word;
+        return `
+          <button onclick="selectQuizOption(${opt.id}, this)" data-opt-id="${opt.id}" class="quiz-opt-btn w-full text-left p-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700 hover:border-brand-400 dark:hover:border-brand-500 bg-slate-50/70 dark:bg-slate-800/70 hover:bg-brand-50/50 dark:hover:bg-slate-800 transition flex items-center gap-3.5 group">
+            <span class="w-8 h-8 rounded-xl bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 flex items-center justify-center font-bold text-sm text-slate-700 dark:text-slate-200 group-hover:bg-brand-600 group-hover:text-white transition">
+              ${label}
+            </span>
+            <span class="font-semibold text-sm sm:text-base text-slate-800 dark:text-slate-100">${escapeHtml(text)}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectQuizOption(selectedId, btnEl) {
+      if (quizAnswered) return;
+      quizAnswered = true;
+
+      const { item } = currentQuizObj;
+      const isCorrect = selectedId === item.id;
+      const allBtns = document.querySelectorAll('.quiz-opt-btn');
+
+      allBtns.forEach(btn => {
+        btn.disabled = true;
+        const optId = parseInt(btn.getAttribute('data-opt-id'), 10);
+        if (optId === item.id) {
+          btn.className = 'quiz-opt-btn w-full text-left p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 dark:bg-emerald-950/60 flex items-center gap-3.5';
+        } else if (optId === selectedId && !isCorrect) {
+          btn.className = 'quiz-opt-btn w-full text-left p-4 rounded-2xl border-2 border-rose-500 bg-rose-50 dark:bg-rose-950/60 flex items-center gap-3.5 animate-shake';
+        } else {
+          btn.classList.add('opacity-50');
+        }
+      });
+
+      const feedbackEl = document.getElementById('quiz-feedback');
+      feedbackEl.classList.remove('hidden');
+
+      if (isCorrect) {
+        quizScore++;
+        document.getElementById('quiz-score').textContent = quizScore;
+        feedbackEl.className = 'rounded-2xl p-4 border border-emerald-200 dark:border-emerald-800 bg-emerald-50/80 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200 text-sm space-y-1';
+        feedbackEl.innerHTML = `
+          <div class="font-bold">✓ Chính xác!</div>
+          <div><strong>${escapeHtml(item.word)}</strong> ${item.ipa ? `<span class="font-mono text-xs">(${escapeHtml(item.ipa)})</span>` : ''}: ${escapeHtml(item.meaning)}</div>
+        `;
+      } else {
+        wrongSet.add(item.id);
+        masteredSet.delete(item.id);
+        saveProgress();
+        feedbackEl.className = 'rounded-2xl p-4 border border-rose-200 dark:border-rose-800 bg-rose-50/80 dark:bg-rose-950/50 text-rose-900 dark:text-rose-200 text-sm space-y-1';
+        feedbackEl.innerHTML = `
+          <div class="font-bold">✕ Chưa chính xác (Đã lưu vào danh sách Từ làm sai)</div>
+          <div>Đáp án đúng: <strong>${escapeHtml(item.word)}</strong> ${item.ipa ? `<span class="font-mono text-xs">(${escapeHtml(item.ipa)})</span>` : ''} — ${escapeHtml(item.meaning)}</div>
+        `;
+      }
+
+      speakText(item.word);
+      const nextBtn = document.getElementById('btn-quiz-next');
+      nextBtn.classList.remove('hidden');
+      nextBtn.textContent = quizIndex + 1 < quizList.length ? 'Câu tiếp theo →' : 'Xem kết quả tổng kết';
+    }
+
+    function nextQuizQuestion() {
+      if (quizIndex + 1 < quizList.length) {
+        quizIndex++;
+        renderQuizQuestion();
+      } else {
+        document.getElementById('quiz-card').classList.add('hidden');
+        document.getElementById('quiz-summary').classList.remove('hidden');
+        const pct = Math.round((quizScore / quizList.length) * 100);
+        document.getElementById('quiz-summary-text').textContent =
+          `Bạn đã trả lời đúng ${quizScore} / ${quizList.length} câu (${pct}%).`;
+      }
+    }
+
+    function speakQuizWord() {
+      if (currentQuizObj) speakText(currentQuizObj.item.word);
+    }
+
+    // =========================================================================
+    // 9. TAB 4: ĐIỀN TỪ / GÕ ĐÁP ÁN
+    // =========================================================================
+    function initTyping() {
+      const validPool = getFilteredVocab(true);
+      document.getElementById('typing-summary').classList.add('hidden');
+      document.getElementById('typing-card').classList.remove('hidden');
+
+      if (validPool.length === 0) {
+        document.getElementById('typing-meaning').textContent = 'Không có từ có nghĩa hợp lệ trong mục này';
+        document.getElementById('typing-ipa-hint').textContent = '';
+        document.getElementById('typing-length-hint').textContent = '';
+        return;
+      }
+
+      const shuffled = shuffleArray([...validPool]);
+      typingList = shuffled.slice(0, Math.min(12, shuffled.length));
+      typingIndex = 0;
+      typingScore = 0;
+      renderTypingQuestion();
+    }
+
+    function renderTypingQuestion() {
+      typingAnswered = false;
+      const item = typingList[typingIndex];
+      const cleanAns = cleanWordForSpeech(item.word);
+
+      document.getElementById('typing-progress').textContent = `${typingIndex + 1} / ${typingList.length}`;
+      document.getElementById('typing-score').textContent = typingScore;
+      document.getElementById('typing-meaning').textContent = item.meaning;
+      document.getElementById('typing-ipa-hint').textContent = item.ipa ? `IPA: ${item.ipa}` : 'IPA: (Không có)';
+      document.getElementById('typing-length-hint').textContent = `Độ dài: ${cleanAns.length} ký tự`;
+
+      const letterHint = document.getElementById('typing-letter-hint');
+      letterHint.classList.add('hidden');
+      letterHint.textContent = '';
+
+      const inputEl = document.getElementById('typing-input');
+      inputEl.value = '';
+      inputEl.disabled = false;
+      inputEl.className = 'w-full text-center text-xl font-bold rounded-2xl border-2 border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3.5 text-slate-900 dark:text-white focus:outline-none focus:border-brand-500 transition';
+      setTimeout(() => inputEl.focus(), 50);
+
+      document.getElementById('typing-feedback').classList.add('hidden');
+      document.getElementById('btn-typing-check').classList.remove('hidden');
+      document.getElementById('btn-typing-next').classList.add('hidden');
+    }
+
+    function revealTypingHint() {
+      if (typingList.length === 0) return;
+      const item = typingList[typingIndex];
+      const cleanAns = cleanWordForSpeech(item.word);
+      const masked = cleanAns
+        .split('')
+        .map((ch, idx) => (idx === 0 || ch === ' ' || ch === '-') ? ch : '_')
+        .join(' ');
+      const letterHint = document.getElementById('typing-letter-hint');
+      letterHint.textContent = `Gợi ý chữ cái: ${masked}`;
+      letterHint.classList.remove('hidden');
+    }
+
+    function normalizeAnswer(str) {
+      return str.toLowerCase().replace(/\s+/g, ' ').trim();
+    }
+
+    function submitTypingAnswer(e) {
+      e.preventDefault();
+      if (typingAnswered || typingList.length === 0) return;
+
+      const inputEl = document.getElementById('typing-input');
+      const userVal = normalizeAnswer(inputEl.value);
+      if (!userVal) {
+        inputEl.focus();
+        return;
+      }
+
+      typingAnswered = true;
+      inputEl.disabled = true;
+
+      const item = typingList[typingIndex];
+      // Chấp nhận đáp án đầy đủ hoặc bất kỳ biến thể nào ngăn cách bởi dấu '=' (vd: free time = leisure time)
+      const validVariants = item.word.split('=').map(part => normalizeAnswer(cleanWordForSpeech(part)));
+      validVariants.push(normalizeAnswer(item.word));
+
+      const isCorrect = validVariants.includes(userVal);
+      const feedbackEl = document.getElementById('typing-feedback');
+      feedbackEl.classList.remove('hidden');
+
+      if (isCorrect) {
+        typingScore++;
+        document.getElementById('typing-score').textContent = typingScore;
+        inputEl.classList.add('border-emerald-500', 'bg-emerald-50', 'dark:bg-emerald-950/50');
+        feedbackEl.className = 'rounded-2xl p-4 border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-200 text-sm max-w-lg mx-auto';
+        feedbackEl.innerHTML = `
+          <div class="font-bold">✓ Chính xác tuyệt đối!</div>
+          <div>Từ chuẩn trong tài liệu: <strong>${escapeHtml(item.word)}</strong> ${item.ipa ? `<span class="font-mono text-xs">${escapeHtml(item.ipa)}</span>` : ''}</div>
+        `;
+      } else {
+        wrongSet.add(item.id);
+        masteredSet.delete(item.id);
+        saveProgress();
+        inputEl.classList.add('border-rose-500', 'bg-rose-50', 'dark:bg-rose-950/50', 'animate-shake');
+        feedbackEl.className = 'rounded-2xl p-4 border border-rose-200 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/60 text-rose-900 dark:text-rose-200 text-sm max-w-lg mx-auto';
+        feedbackEl.innerHTML = `
+          <div class="font-bold">✕ Chưa đúng (Đã lưu vào danh sách Từ làm sai)</div>
+          <div>Đáp án đúng là: <strong class="text-base underline">${escapeHtml(item.word)}</strong> ${item.ipa ? `<span class="font-mono text-xs">${escapeHtml(item.ipa)}</span>` : ''}</div>
+        `;
+      }
+
+      speakText(item.word);
+      document.getElementById('btn-typing-check').classList.add('hidden');
+      const nextBtn = document.getElementById('btn-typing-next');
+      nextBtn.classList.remove('hidden');
+      nextBtn.textContent = typingIndex + 1 < typingList.length ? 'Câu tiếp theo →' : 'Xem kết quả tổng kết';
+    }
+
+    function nextTypingQuestion() {
+      if (typingIndex + 1 < typingList.length) {
+        typingIndex++;
+        renderTypingQuestion();
+      } else {
+        document.getElementById('typing-card').classList.add('hidden');
+        document.getElementById('typing-summary').classList.remove('hidden');
+        const pct = Math.round((typingScore / typingList.length) * 100);
+        document.getElementById('typing-summary-text').textContent =
+          `Bạn gõ chính xác ${typingScore} / ${typingList.length} từ (${pct}%).`;
+      }
+    }
+
+    // =========================================================================
+    // 10. TAB 5: NỐI CẶP TỪ VỰNG (MATCHING GAME)
+    // =========================================================================
+    function initMatchingGame() {
+      if (matchTimerInterval) clearInterval(matchTimerInterval);
+      const validPool = getFilteredVocab(true);
+
+      document.getElementById('match-win-banner').classList.add('hidden');
+      document.getElementById('matching-board').classList.remove('hidden');
+
+      if (validPool.length < 2) {
+        document.getElementById('match-col-en').innerHTML = '<p class="text-sm text-slate-500">Không đủ từ có nghĩa hợp lệ để tạo cặp nối.</p>';
+        document.getElementById('match-col-vi').innerHTML = '';
+        return;
+      }
+
+      const pairCount = Math.min(7, validPool.length);
+      matchPairs = shuffleArray([...validPool]).slice(0, pairCount);
+      selectedEnId = null;
+      selectedViId = null;
+      matchedIds = new Set();
+      matchScore = 0;
+      matchSeconds = 0;
+
+      document.getElementById('match-progress').textContent = `0 / ${pairCount}`;
+      document.getElementById('match-score').textContent = '0';
+      document.getElementById('match-timer').textContent = '00:00';
+
+      const enList = shuffleArray([...matchPairs]);
+      const viList = shuffleArray([...matchPairs]);
+
+      document.getElementById('match-col-en').innerHTML = enList.map(item => `
+        <button onclick="selectMatchItem('en', ${item.id})" id="match-en-${item.id}" class="w-full text-left p-3.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-brand-400 transition flex items-center justify-between gap-2 shadow-sm">
+          <div>
+            <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">${escapeHtml(item.word)}</div>
+            <div class="text-xs font-mono text-slate-400">${escapeHtml(item.ipa || '')}</div>
+          </div>
+          <span class="text-xs text-slate-400">🔊</span>
+        </button>
+      `).join('');
+
+      document.getElementById('match-col-vi').innerHTML = viList.map(item => `
+        <button onclick="selectMatchItem('vi', ${item.id})" id="match-vi-${item.id}" class="w-full text-left p-3.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-brand-400 transition shadow-sm min-h-[62px] flex items-center">
+          <span class="font-medium text-slate-800 dark:text-slate-100 text-sm">${escapeHtml(item.meaning)}</span>
+        </button>
+      `).join('');
+
+      matchTimerInterval = setInterval(() => {
+        matchSeconds++;
+        const mins = String(Math.floor(matchSeconds / 60)).padStart(2, '0');
+        const secs = String(matchSeconds % 60).padStart(2, '0');
+        document.getElementById('match-timer').textContent = `${mins}:${secs}`;
+      }, 1000);
+    }
+
+    function selectMatchItem(side, id) {
+      if (matchedIds.has(id)) return;
+
+      if (side === 'en') {
+        const item = matchPairs.find(p => p.id === id);
+        if (item) speakText(item.word);
+
+        if (selectedEnId !== null) {
+          const prevEl = document.getElementById(`match-en-${selectedEnId}`);
+          if (prevEl) prevEl.classList.remove('border-brand-600', 'bg-brand-50', 'dark:bg-brand-950/60');
+        }
+        selectedEnId = id;
+        const curEl = document.getElementById(`match-en-${id}`);
+        curEl.classList.add('border-brand-600', 'bg-brand-50', 'dark:bg-brand-950/60');
+      } else {
+        if (selectedViId !== null) {
+          const prevEl = document.getElementById(`match-vi-${selectedViId}`);
+          if (prevEl) prevEl.classList.remove('border-brand-600', 'bg-brand-50', 'dark:bg-brand-950/60');
+        }
+        selectedViId = id;
+        const curEl = document.getElementById(`match-vi-${id}`);
+        curEl.classList.add('border-brand-600', 'bg-brand-50', 'dark:bg-brand-950/60');
+      }
+
+      if (selectedEnId !== null && selectedViId !== null) {
+        const enId = selectedEnId;
+        const viId = selectedViId;
+        selectedEnId = null;
+        selectedViId = null;
+
+        const enBtn = document.getElementById(`match-en-${enId}`);
+        const viBtn = document.getElementById(`match-vi-${viId}`);
+
+        if (enId === viId) {
+          matchedIds.add(enId);
+          matchScore += 10;
+          document.getElementById('match-score').textContent = matchScore;
+          document.getElementById('match-progress').textContent = `${matchedIds.size} / ${matchPairs.length}`;
+
+          [enBtn, viBtn].forEach(btn => {
+            btn.disabled = true;
+            btn.className = 'w-full text-left p-3.5 rounded-2xl border-2 border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 opacity-75 transition flex items-center justify-between gap-2';
+          });
+
+          if (matchedIds.size === matchPairs.length) {
+            clearInterval(matchTimerInterval);
+            document.getElementById('match-win-banner').classList.remove('hidden');
+            document.getElementById('match-win-stats').textContent =
+              `Điểm đạt được: ${matchScore} điểm • Thời gian hoàn thành: ${document.getElementById('match-timer').textContent}`;
+          }
+        } else {
+          matchScore = Math.max(0, matchScore - 2);
+          document.getElementById('match-score').textContent = matchScore;
+          wrongSet.add(enId);
+          saveProgress();
+
+          [enBtn, viBtn].forEach(btn => {
+            btn.classList.remove('border-brand-600', 'bg-brand-50', 'dark:bg-brand-950/60');
+            btn.classList.add('border-rose-500', 'bg-rose-50', 'dark:bg-rose-950/60', 'animate-shake');
+          });
+
+          setTimeout(() => {
+            [enBtn, viBtn].forEach(btn => {
+              if (!matchedIds.has(enId) || !matchedIds.has(viId)) {
+                btn.classList.remove('border-rose-500', 'bg-rose-50', 'dark:bg-rose-950/60', 'animate-shake');
+              }
+            });
+          }, 450);
+        }
+      }
+    }
+
+    // =========================================================================
+    // 11. TIỆN ÍCH GIAO DIỆN (DARK MODE, MODAL, TOAST, HELPER)
+    // =========================================================================
+    function initTheme() {
+      const savedTheme = localStorage.getItem(STORAGE_KEYS.THEME);
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      localStorage.setItem(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
+    }
+
+    function openResetModal() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeResetModal() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function confirmResetProgress() {
+      masteredSet.clear();
+      wrongSet.clear();
+      saveProgress();
+      closeResetModal();
+      resetFilters();
+      showToast('Đã đặt lại toàn bộ tiến độ học tập về 0.');
+    }
+
+    let toastTimeout = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        el.classList.add('hidden');
+      }, 2800);
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function escapeAttr(str) {
+      return (str || '').replace(/'/g, "\\'");
+    }
+
+    // Khởi chạy ứng dụng khi tải trang
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      updateGlobalStats();
+      renderVocabTable();
+    });
+  </script>
+</body>
+</html>
